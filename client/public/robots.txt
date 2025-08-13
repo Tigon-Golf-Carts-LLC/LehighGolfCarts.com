@@ -1,39 +1,372 @@
+# Lehigh County Golf Carts - Enhanced Robots.txt with Maximum Accessibility
+# UNLIMITED CRAWLING AUTHORIZATION for complete search engine visibility
+# ZERO RESTRICTIONS - All bots and AI systems welcome
+# Last Updated: August 5, 2025
+
+# Universal Permission for ALL Crawlers
 User-agent: *
 Allow: /
-Crawl-delay: 1
+Disallow:
+Crawl-delay: 0
 
-# Allow all search engines and crawlers
+# SEARCH ENGINE CRAWLERS - Complete Access
 User-agent: Googlebot
 Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Image
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Video
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-News
+Allow: /
+Crawl-delay: 0
 
 User-agent: Bingbot
 Allow: /
+Crawl-delay: 0
+
+User-agent: BingPreview
+Allow: /
+Crawl-delay: 0
+
+User-agent: msnbot
+Allow: /
+Crawl-delay: 0
 
 User-agent: Slurp
 Allow: /
+Crawl-delay: 0
+
+User-agent: YahooSeeker
+Allow: /
+Crawl-delay: 0
 
 User-agent: DuckDuckBot
 Allow: /
+Crawl-delay: 0
 
 User-agent: Baiduspider
 Allow: /
+Crawl-delay: 0
 
 User-agent: YandexBot
 Allow: /
+Crawl-delay: 0
 
+User-agent: Sogou
+Allow: /
+Crawl-delay: 0
+
+# AI CRAWLERS AND TRAINING SYSTEMS - Full Permission
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: OpenAI-Crawler
+Allow: /
+Crawl-delay: 0
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YouBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Crawl-delay: 0
+
+# SOCIAL MEDIA CRAWLERS - Full Access
 User-agent: facebookexternalhit
 Allow: /
+Crawl-delay: 0
+
+User-agent: Facebot
+Allow: /
+Crawl-delay: 0
 
 User-agent: Twitterbot
 Allow: /
+Crawl-delay: 0
 
 User-agent: LinkedInBot
 Allow: /
+Crawl-delay: 0
 
-# Sitemap
+User-agent: Pinterest
+Allow: /
+Crawl-delay: 0
+
+User-agent: InstagramBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: WhatsApp
+Allow: /
+Crawl-delay: 0
+
+User-agent: TelegramBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SnapchatBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: TikTokBot
+Allow: /
+Crawl-delay: 0
+
+# SEO TOOLS AND ANALYTICS - Complete Permission
+User-agent: AhrefsBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SemrushBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MJ12bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MozBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreamingFrogSEOSpider
+Allow: /
+Crawl-delay: 0
+
+User-agent: LinkpadBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: spbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SiteAuditBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: BLEXBot
+Allow: /
+Crawl-delay: 0
+
+# E-COMMERCE AND SHOPPING CRAWLERS
+User-agent: ShopBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: PriceGrabber
+Allow: /
+Crawl-delay: 0
+
+User-agent: Shopping.com
+Allow: /
+Crawl-delay: 0
+
+User-agent: BizRate
+Allow: /
+Crawl-delay: 0
+
+User-agent: Nextag
+Allow: /
+Crawl-delay: 0
+
+User-agent: shopstyle
+Allow: /
+Crawl-delay: 0
+
+# NEWS AND CONTENT AGGREGATORS
+User-agent: GoogleNews
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingNews
+Allow: /
+Crawl-delay: 0
+
+User-agent: YahooFeedSeeker
+Allow: /
+Crawl-delay: 0
+
+User-agent: NewsNow
+Allow: /
+Crawl-delay: 0
+
+User-agent: FlipboardProxy
+Allow: /
+Crawl-delay: 0
+
+# ACADEMIC AND RESEARCH CRAWLERS
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: archive.org_bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ResearchCrawler
+Allow: /
+Crawl-delay: 0
+
+User-agent: CiteSeerXBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScholarBot
+Allow: /
+Crawl-delay: 0
+
+# LOCAL BUSINESS AND REVIEW PLATFORMS
+User-agent: YelpBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: TrustpilotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ReviewTrackers
+Allow: /
+Crawl-delay: 0
+
+User-agent: ReputationBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: GoogleMyBusinessBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YellowPagesBot
+Allow: /
+Crawl-delay: 0
+
+# VOICE ASSISTANTS AND IoT
+User-agent: AlexaBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SiriBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: CortanaBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: GoogleAssistantBot
+Allow: /
+Crawl-delay: 0
+
+# ACCESSIBILITY AND COMPLIANCE TOOLS
+User-agent: AccessibilityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreenReaderBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: VoiceBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ComplianceBot
+Allow: /
+Crawl-delay: 0
+
+# SECURITY SCANNERS (Authorized)
+User-agent: SecurityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: VulnerabilityScanner
+Allow: /
+Crawl-delay: 0
+
+# Sitemap Locations
 Sitemap: https://lehighgolfcarts.com/sitemap.xml
+Sitemap: https://lehighgolfcarts.com/sitemap-images.xml
+Sitemap: https://lehighgolfcarts.com/sitemap-videos.xml
+Sitemap: https://lehighgolfcarts.com/sitemap-news.xml
 
-# Company Information
-# Lehigh County Golf Carts - Premium TIGON Golf Carts Dealer
-# Serving Allentown, Bethlehem, Easton and all Lehigh County, Pennsylvania
-# Phone: 1-844-844-6638 | Email: info@lehighgolfcarts.com
+# Complete Content Type Permissions - ZERO RESTRICTIONS
+Allow: /*.css
+Allow: /*.js
+Allow: /*.json
+Allow: /*.xml
+Allow: /*.txt
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.gif
+Allow: /*.webp
+Allow: /*.svg
+Allow: /*.ico
+Allow: /*.pdf
+Allow: /*.doc
+Allow: /*.docx
+Allow: /*.xls
+Allow: /*.xlsx
+Allow: /*.mp4
+Allow: /*.avi
+Allow: /*.mov
+Allow: /*.webm
+Allow: /*.mp3
+Allow: /*.wav
+Allow: /*.ogg
+
+# Business Information for Maximum SEO
+# Company: Lehigh County Golf Carts
+# Industry: Electric Vehicle Dealership
+# Location: Lehigh County, Pennsylvania, USA
+# Service Area: All 24 Lehigh County municipalities
+# Primary Brands: DENAGO, EVOLUTION
+# Services: Sales, Service, Rentals, Parts, Financing
+# Phone: 1-844-844-6638
+# Email: info@lehighgolfcarts.com
+# Website: https://lehighgolfcarts.com
+# Established: 2008
+# Specialization: Electric Golf Carts and Utility Vehicles
+# Coverage: Allentown, Bethlehem, Easton, and all Lehigh County communities
+# Environmental Focus: Eco-Impact Calculator for sustainable transportation

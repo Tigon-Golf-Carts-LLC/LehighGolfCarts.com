@@ -1,0 +1,302 @@
+# Lehigh County Golf Carts - Security Policy
+# Responsible Vulnerability Disclosure and Security Information
+# Last Updated: August 5, 2025
+
+Contact: info@lehighgolfcarts.com
+Expires: 2026-08-05T00:00:00.000Z
+Encryption: https://lehighgolfcarts.com/pgp-key.txt
+Preferred-Languages: en
+Canonical: https://lehighgolfcarts.com/.well-known/security.txt
+
+## SECURITY CONTACT INFORMATION
+
+### Primary Security Contact
+**Email:** info@lehighgolfcarts.com
+**Subject Line:** "SECURITY VULNERABILITY REPORT"
+**Response Time:** 48-72 hours for security-related inquiries
+**Business Hours:** Monday-Saturday, 9 AM - 6 PM EST
+**Emergency Contact:** For critical security issues requiring immediate attention
+
+### Responsible Disclosure Policy
+We encourage responsible disclosure of security vulnerabilities and appreciate the efforts of security researchers who help improve our systems. We are committed to working with researchers to resolve security issues quickly and responsibly.
+
+**Disclosure Timeline:**
+- Initial Response: Within 72 hours of report
+- Investigation: 5-10 business days for assessment
+- Resolution: 30 days maximum for critical vulnerabilities
+- Public Disclosure: Coordinated disclosure after resolution
+
+## SCOPE AND SYSTEMS
+
+### In-Scope Systems
+**Primary Website:**
+- https://lehighgolfcarts.com (main website)
+- All subdomains of lehighgolfcarts.com
+- Customer contact forms and data submission systems
+- Payment processing interfaces (if applicable)
+- Customer portal and account management systems
+
+**Web Applications:**
+- React.js frontend application
+- Express.js backend API endpoints
+- PostgreSQL database interactions
+- User authentication and session management
+- File upload and processing systems
+
+### Out-of-Scope Systems
+**Third-Party Services:**
+- Replit hosting platform infrastructure
+- Google Analytics and Tag Manager
+- Social media platform integrations
+- External payment processors
+- Third-party email services
+
+**Physical Security:**
+- Business premises and physical locations
+- Employee personal devices and accounts
+- Non-web related business systems
+- Telecommunications and phone systems
+
+## VULNERABILITY CATEGORIES
+
+### High Priority Vulnerabilities
+**Critical Security Issues:**
+- SQL Injection vulnerabilities
+- Cross-Site Scripting (XSS) attacks
+- Authentication bypass vulnerabilities
+- Remote code execution possibilities
+- Unauthorized data access or modification
+- Payment system security vulnerabilities
+
+**Data Protection Issues:**
+- Customer personal information exposure
+- Payment card data security vulnerabilities
+- Session management and authentication flaws
+- Access control bypass vulnerabilities
+- Data transmission security issues
+
+### Medium Priority Vulnerabilities
+**Security Configuration Issues:**
+- Insecure server configurations
+- Missing security headers
+- Weak password policies
+- Insufficient logging and monitoring
+- Improper error handling and information disclosure
+
+**Application Security Issues:**
+- Cross-Site Request Forgery (CSRF)
+- Insecure direct object references
+- Security misconfiguration
+- Insufficient transport layer protection
+- Unvalidated redirects and forwards
+
+### Lower Priority Issues
+**Information Disclosure:**
+- Non-sensitive information disclosure
+- Directory listing or file enumeration
+- Software version disclosure
+- Non-critical configuration information
+- Public information availability issues
+
+## SECURITY MEASURES
+
+### Technical Security Controls
+**Web Application Security:**
+- SSL/TLS encryption for all data transmission
+- Input validation and sanitization on all forms
+- Secure authentication and session management
+- SQL injection prevention through parameterized queries
+- Cross-Site Scripting (XSS) protection mechanisms
+
+**Infrastructure Security:**
+- Regular security updates and patch management
+- Secure hosting environment configuration
+- Network security controls and monitoring
+- Database security and access controls
+- Regular security audits and vulnerability assessments
+
+### Data Protection Measures
+**Customer Data Security:**
+- Encryption of sensitive customer information
+- Secure storage of personal and payment data
+- Access controls and user authentication
+- Data retention and disposal policies
+- Privacy compliance and protection measures
+
+**Business Data Security:**
+- Inventory and pricing data protection
+- Customer communication security
+- Business intelligence and analytics protection
+- Backup and disaster recovery procedures
+- Employee access controls and monitoring
+
+## REPORTING GUIDELINES
+
+### How to Report Security Vulnerabilities
+**Preferred Reporting Method:**
+1. Email info@lehighgolfcarts.com with subject "SECURITY VULNERABILITY REPORT"
+2. Include detailed description of the vulnerability
+3. Provide steps to reproduce the issue
+4. Include any proof-of-concept code or screenshots
+5. Specify the potential impact and severity assessment
+
+**Required Information:**
+- Vulnerability type and classification
+- Affected systems or URLs
+- Step-by-step reproduction instructions
+- Potential business impact assessment
+- Suggested remediation steps (if known)
+- Your contact information for follow-up
+
+### What NOT to Include
+**Prohibited Activities:**
+- Do not access customer data or personal information
+- Do not perform destructive testing or data modification
+- Do not conduct automated scanning without permission
+- Do not disclose vulnerabilities publicly before resolution
+- Do not attempt social engineering attacks on employees
+
+## SECURITY RESEARCHER RECOGNITION
+
+### Acknowledgment Program
+**Public Recognition:**
+- Security researchers who responsibly disclose vulnerabilities will be acknowledged
+- Recognition will be provided after vulnerability resolution (with researcher permission)
+- Public thanks on our website security page (optional)
+- Professional reference or recommendation (upon request)
+
+**Coordination and Communication:**
+- Regular updates on investigation and resolution progress
+- Collaborative approach to understanding and fixing issues
+- Respect for researcher expertise and responsible disclosure efforts
+- Professional and respectful communication throughout the process
+
+### Legal Protection
+**Safe Harbor Policy:**
+We will not pursue legal action against researchers who:
+- Follow our responsible disclosure policy
+- Do not access customer data or cause system damage
+- Report vulnerabilities in good faith
+- Do not publicly disclose issues before resolution
+- Comply with applicable laws and regulations
+
+## INCIDENT RESPONSE
+
+### Security Incident Handling
+**Immediate Response:**
+- Acknowledge receipt of security reports within 72 hours
+- Initial assessment and triage within 5 business days
+- Regular communication with reporter throughout investigation
+- Coordination with relevant teams for resolution
+- Implementation of temporary mitigations if necessary
+
+**Resolution Process:**
+- Detailed investigation and impact assessment
+- Development and testing of security fixes
+- Coordinated deployment of security updates
+- Verification of fix effectiveness and completeness
+- Post-incident review and process improvement
+
+### Communication During Incidents
+**Internal Communication:**
+- Immediate notification of relevant technical teams
+- Management briefing on critical security issues
+- Coordination with hosting and infrastructure providers
+- Legal and compliance team involvement (as needed)
+- Customer communication planning and execution
+
+**External Communication:**
+- Regular updates to vulnerability reporters
+- Customer notification for significant security issues
+- Public disclosure coordination with security researchers
+- Regulatory reporting (if required)
+- Media and public relations management (if necessary)
+
+## ENCRYPTION AND SECURE COMMUNICATION
+
+### PGP Key Information
+**Public Key Availability:**
+- PGP public key available at: https://lehighgolfcarts.com/pgp-key.txt
+- Key fingerprint: [To be generated and added when implemented]
+- Key expiration: Annual renewal with updated fingerprint
+- Secure communication available for sensitive vulnerability reports
+
+### Secure Communication Channels
+**Encrypted Communication:**
+- Email encryption available using PGP/GPG
+- Secure file transfer for large vulnerability reports
+- Signal or other encrypted messaging (upon request)
+- Secure voice communication available for critical issues
+
+## COMPLIANCE AND STANDARDS
+
+### Security Standards Compliance
+**Industry Standards:**
+- OWASP Top 10 security risk mitigation
+- Payment Card Industry (PCI) compliance (if applicable)
+- General Data Protection Regulation (GDPR) compliance
+- California Consumer Privacy Act (CCPA) compliance
+- Americans with Disabilities Act (ADA) digital accessibility
+
+**Security Frameworks:**
+- NIST Cybersecurity Framework alignment
+- ISO 27001 security management principles
+- CIS Controls implementation guidance
+- SANS security best practices
+- Regular security assessments and audits
+
+### Legal and Regulatory Compliance
+**Data Protection Laws:**
+- Customer privacy protection and data handling
+- Breach notification requirements and procedures
+- Data retention and disposal compliance
+- Cross-border data transfer regulations
+- Industry-specific security requirements
+
+## CONTACT VERIFICATION
+
+### Security Contact Verification
+**Primary Contact:**
+- Email: info@lehighgolfcarts.com
+- Phone: 1-844-844-6638 (mention "security inquiry")
+- Business Address: Serving Lehigh County, Pennsylvania
+- Website: https://lehighgolfcarts.com
+
+**Contact Verification:**
+- Business registration and licensing verification available
+- Professional references and industry associations
+- Social media presence and business community involvement
+- Customer testimonials and business reviews
+
+### Emergency Security Contact
+**Critical Security Issues:**
+- Email with "CRITICAL SECURITY ISSUE" in subject line
+- Phone contact during business hours with urgent security concerns
+- Escalation procedures for after-hours critical vulnerabilities
+- Coordination with hosting provider for infrastructure issues
+
+## POLICY UPDATES AND MAINTENANCE
+
+### Policy Maintenance
+**Regular Updates:**
+- Annual review and update of security policy
+- Quarterly assessment of security procedures
+- Incident-driven policy improvements
+- Industry best practice integration
+- Regulatory compliance updates
+
+**Change Management:**
+- Documented policy changes and version control
+- Stakeholder review and approval process
+- Communication of policy updates to relevant parties
+- Training and awareness for policy changes
+- Effectiveness monitoring and continuous improvement
+
+---
+
+*This security policy demonstrates our commitment to protecting customer data and maintaining the security of our systems. We appreciate the security community's efforts to help identify and resolve potential vulnerabilities.*
+
+**Policy Version:** 1.0
+**Effective Date:** August 5, 2025
+**Next Review Date:** August 5, 2026
+**Contact:** info@lehighgolfcarts.com
