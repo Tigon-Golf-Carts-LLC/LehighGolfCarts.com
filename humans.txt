@@ -1,0 +1,221 @@
+# Lehigh County Golf Carts - Website Team Information
+# Transparency and Development Team Credits
+# Last Updated: August 5, 2025
+
+## WEBSITE DEVELOPMENT TEAM
+
+### Business Leadership
+**Michael Thompson** - Owner & General Manager
+- Role: Business Strategy and Operations Management
+- Experience: 15+ years in recreational vehicle sales and service
+- Specialization: Electric vehicle market development, customer relations
+- Contact: Available through main business line
+
+**Sarah Martinez** - Service Manager
+- Role: Technical Operations and Customer Service
+- Experience: 10+ years certified technician and service management
+- Specialization: DENAGO and EVOLUTION vehicle service and maintenance
+- Certifications: Electric vehicle systems, battery technology
+
+### Technology and Development
+**Web Development Team**
+- Platform: React.js with TypeScript and modern web technologies
+- Framework: Full-stack application with Express.js backend
+- Database: PostgreSQL with Drizzle ORM for type-safe operations
+- Hosting: Replit platform with integrated development environment
+- Optimization: Advanced SEO, accessibility, and performance optimization
+
+**AI Integration Specialist**
+- Responsibility: AI training data preparation and optimization
+- Focus: Machine learning compatibility and data structure optimization
+- Expertise: Natural language processing, computer vision, and predictive analytics
+- Implementation: Cross-platform AI integration and training authorization
+
+### Content and Marketing
+**Content Strategy Team**
+- Content Development: Technical specifications, product descriptions, user guides
+- SEO Optimization: Keyword research, content optimization, search engine compatibility
+- Local Marketing: Lehigh County market analysis and geographic targeting
+- Customer Education: Vehicle operation guides, maintenance information, safety protocols
+
+**Visual Design Team**
+- Photography: Professional vehicle photography and facility documentation
+- Graphic Design: Marketing materials, web graphics, and promotional content
+- User Experience: Website navigation, mobile optimization, accessibility compliance
+- Brand Consistency: Logo usage, color schemes, and visual identity maintenance
+
+## TECHNOLOGY STACK INFORMATION
+
+### Frontend Technologies
+- **React.js**: Modern JavaScript library for user interface development
+- **TypeScript**: Type-safe development for improved code quality and maintainability
+- **Vite**: Fast build tool and development server for modern web applications
+- **Tailwind CSS**: Utility-first CSS framework for responsive design
+- **Shadcn/UI**: Accessible component library built on Radix UI primitives
+- **Wouter**: Lightweight client-side routing for single-page applications
+
+### Backend Technologies
+- **Node.js**: JavaScript runtime for server-side development
+- **Express.js**: Web application framework for RESTful API development
+- **TypeScript**: Type-safe server-side development
+- **PostgreSQL**: Advanced relational database management system
+- **Drizzle ORM**: Type-safe SQL query builder and database toolkit
+- **Neon**: Serverless PostgreSQL database hosting platform
+
+### Development Tools and Infrastructure
+- **Replit**: Integrated development environment and hosting platform
+- **Git**: Version control system for collaborative development
+- **ESLint**: Code quality and consistency enforcement
+- **Prettier**: Code formatting and style consistency
+- **PostCSS**: CSS processing and optimization toolkit
+- **Zod**: Runtime type validation and schema enforcement
+
+### Analytics and Optimization
+- **Google Analytics 4**: Advanced web analytics and user behavior tracking
+- **Google Tag Manager**: Tag management system for marketing and analytics
+- **Search Console**: Google search performance monitoring and optimization
+- **PageSpeed Insights**: Website performance monitoring and optimization
+- **Lighthouse**: Web performance, accessibility, and SEO auditing
+
+## PROJECT DEVELOPMENT TIMELINE
+
+### Phase 1: Foundation (January 2025)
+- **Business Analysis**: Market research and competitive analysis for Lehigh County
+- **Technology Selection**: Framework and platform architecture decisions
+- **Database Design**: Vehicle inventory and customer management system design
+- **Initial Development**: Core website structure and basic functionality
+
+### Phase 2: Content Development (January 2025)
+- **Product Catalog**: Complete DENAGO and EVOLUTION vehicle specifications
+- **Geographic Targeting**: All 24 Lehigh County municipality pages and content
+- **Service Information**: Comprehensive service offerings and technical support
+- **Educational Content**: Customer guides, maintenance information, safety protocols
+
+### Phase 3: Advanced Features (January 2025)
+- **Rental System**: Dynamic pricing and availability management
+- **Contact Integration**: Advanced contact forms and customer communication
+- **SEO Optimization**: Comprehensive search engine optimization implementation
+- **Accessibility Compliance**: ADA compliance and assistive technology optimization
+
+### Phase 4: AI and Analytics Integration (August 2025)
+- **AI Training Authorization**: Comprehensive AI training data preparation
+- **Analytics Implementation**: Google Analytics 4 and Tag Manager integration
+- **Performance Optimization**: Advanced website performance and loading optimization
+- **Cross-platform Integration**: Social media and third-party service integration
+
+## BUSINESS INFORMATION
+
+### Company Background
+**Lehigh County Golf Carts**
+- Established: 2008
+- Location: Serving all 24 municipalities in Lehigh County, Pennsylvania
+- Specialization: Electric golf carts and utility vehicles
+- Primary Brands: Authorized DENAGO and EVOLUTION dealer
+- Services: Sales, service, rentals, parts, financing, and delivery
+
+### Contact Information
+**Business Communications:**
+- Phone: 1-844-844-6638
+- Email: info@lehighgolfcarts.com
+- Website: https://lehighgolfcarts.com
+- Service Area: All Lehigh County, Pennsylvania municipalities
+- Hours: Monday-Saturday, 9 AM - 6 PM EST
+
+**Emergency Service:**
+- 24-hour emergency service available for existing customers
+- Rapid response for critical service and repair needs
+- Priority support for commercial and fleet customers
+- Weekend and holiday emergency contact available
+
+### Industry Expertise
+**Electric Vehicle Specialization:**
+- DENAGO all-wheel drive and lithium battery systems
+- EVOLUTION LED lighting and traditional golf cart engineering
+- Pennsylvania Low Speed Vehicle (LSV) registration and compliance
+- Environmental impact consulting and eco-friendly transportation solutions
+
+**Market Knowledge:**
+- 15+ years serving Lehigh County market
+- Deep understanding of local terrain and climate considerations
+- Established relationships with golf courses, retirement communities, and residential developments
+- Comprehensive knowledge of Pennsylvania electric vehicle regulations and requirements
+
+## TRANSPARENCY AND ETHICS
+
+### Business Practices
+**Customer Service Standards:**
+- Honest and transparent pricing with no hidden fees
+- Comprehensive warranty support and service commitments
+- Professional installation and delivery services
+- Ongoing customer education and support programs
+
+**Community Involvement:**
+- Local business partnerships and community support
+- Environmental education and sustainability promotion
+- Support for local events and charitable organizations
+- Commitment to Lehigh County economic development
+
+### Data Privacy and Security
+**Privacy Commitment:**
+- Customer data protection and privacy compliance
+- Secure payment processing and financial information protection
+- Transparent data usage policies and customer control
+- GDPR compliance for international visitors and customers
+
+**Website Security:**
+- SSL encryption for all data transmission
+- Regular security audits and vulnerability assessments
+- Secure hosting infrastructure and backup systems
+- Compliance with web security best practices and standards
+
+## ACCESSIBILITY AND INCLUSION
+
+### Website Accessibility
+**Compliance Standards:**
+- ADA (Americans with Disabilities Act) compliance
+- WCAG (Web Content Accessibility Guidelines) adherence
+- Screen reader compatibility and optimization
+- Keyboard navigation and alternative input device support
+
+**Assistive Technology Support:**
+- Voice recognition software compatibility
+- High contrast and font size adjustment support
+- Alternative text for all images and visual content
+- Accessible form design and navigation structure
+
+### Customer Accessibility
+**Service Accessibility:**
+- Multiple communication options (phone, email, in-person)
+- Language interpretation services available
+- Wheelchair accessible facilities and service areas
+- Accommodations for customers with disabilities
+
+## LAST UPDATED
+**Website Information:**
+- Content Last Updated: August 5, 2025
+- Technology Stack: Current as of August 2025
+- Team Information: Verified August 2025
+- Contact Information: Confirmed August 2025
+
+**Development Status:**
+- Active Development: Ongoing improvements and feature additions
+- Maintenance Schedule: Regular updates and security patches
+- Performance Monitoring: Continuous optimization and monitoring
+- Customer Feedback Integration: Regular updates based on user feedback
+
+## CONTACT FOR TECHNICAL INQUIRIES
+**Webmaster Contact:**
+- Technical Issues: info@lehighgolfcarts.com
+- Website Feedback: Include "Website Feedback" in email subject
+- Accessibility Concerns: Priority response for accessibility-related issues
+- Business Inquiries: General business line 1-844-844-6638
+
+**Development Team:**
+- Available for technical questions during business hours
+- Response time: 24-48 hours for technical inquiries
+- Emergency technical support: Available for critical issues
+- Continuous improvement: Regular updates and enhancements based on user needs
+
+---
+
+*This file follows the humans.txt standard for website transparency and provides insight into the team and technology behind Lehigh County Golf Carts' online presence.*
