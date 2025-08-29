@@ -24,7 +24,7 @@ export const generateOrganizationSchema = () => ({
     "https://lehighgolfcarts.com/attached_assets/Lehigh%20County%20Golf%20Carts_1753721745051.png",
     "https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
   ],
-  "telephone": "1-844-844-6638",
+  "telephone": "484-944-6663",
   "email": "sales@tigongolfcarts.com",
   "address": {
     "@type": "PostalAddress",
@@ -89,7 +89,7 @@ export const generateLocalBusinessSchema = () => ({
   "name": "Lehigh County Golf Carts",
   "description": "Premier golf cart dealer serving all 24 Lehigh County municipalities with electric vehicle sales, service, and rentals.",
   "url": "https://lehighgolfcarts.com",
-  "telephone": "1-844-844-6638",
+  "telephone": "484-944-6663",
   "email": "sales@tigongolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
@@ -193,7 +193,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "seller": {
       "@type": "Organization",
       "name": "Lehigh County Golf Carts",
-      "telephone": "1-844-844-6638",
+      "telephone": "484-944-6663",
       "email": "info@lehighgolfcarts.com"
     },
     "url": `https://lehighgolfcarts.com/vehicles/${vehicle.id}`
@@ -318,7 +318,7 @@ export const generateContactPageSchema = () => ({
     "contactPoint": [
       {
         "@type": "ContactPoint",
-        "telephone": "1-844-844-6638",
+        "telephone": "484-944-6663",
         "contactType": "customer service",
         "areaServed": "US",
         "availableLanguage": "English"

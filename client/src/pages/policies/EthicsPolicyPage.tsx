@@ -228,7 +228,9 @@ export default function EthicsPolicyPage() {
                 <p className="mb-2"><strong>Ethics and Compliance</strong></p>
                 <p className="mb-2">Lehigh County Golf Carts</p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com (Confidential Ethics Reports)</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Email: lehighgolfcarts@gmail.com</p>
+                <p className="mb-2">Phone: 484-944-6663</p>
+                <p className="mb-2">Address: 1670 Church Rd, Allentown, PA 18104</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p className="mb-2">Website: lehighgolfcarts.com</p>
                 <p>Confidential and anonymous reporting available</p>

@@ -33,8 +33,8 @@ export default function ServiceSchema({
       "provider": {
         "@type": "LocalBusiness",
         "name": provider,
-        "telephone": "1-844-844-6638",
-        "email": "info@lehighgolfcarts.com",
+        "telephone": "484-944-6663",
+        "email": ["info@lehighgolfcarts.com", "lehighgolfcarts@gmail.com"],
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Lehigh County",
@@ -53,7 +53,7 @@ export default function ServiceSchema({
       "availableChannel": availableChannel.map(channel => ({
         "@type": "ServiceChannel",
         "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://lehighgolfcarts.com" : undefined,
-        "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "1-844-844-6638" : undefined
+        "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "484-944-6663" : undefined
       })),
       ...(offers.length > 0 && {
         "offers": offers.map(offer => ({

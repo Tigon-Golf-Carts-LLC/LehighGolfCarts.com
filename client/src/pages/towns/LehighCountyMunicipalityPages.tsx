@@ -202,7 +202,7 @@ export function LehighCountyMunicipalityPage({ municipalitySlug }: LehighCountyM
                 <CardContent className="space-y-3">
                   <div className="flex items-center gap-3">
                     <Phone className="h-4 w-4 text-gray-500" />
-                    <span>1-844-844-6638</span>
+                    <span>484-944-6663</span>
                   </div>
                   <div className="flex items-center gap-3">
                     <Mail className="h-4 w-4 text-gray-500" />

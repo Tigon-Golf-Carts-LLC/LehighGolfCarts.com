@@ -18,12 +18,12 @@ function LehighCountyTownPage({ townName, townType, slug }: LehighCountyTownPage
 
   // SEO optimized titles and descriptions with search intent
   const pageTitle = `Golf Carts ${townName} PA | Electric Cart Sales & Service | Lehigh County Golf Carts`;
-  const pageDescription = `Professional golf cart sales, service & rentals in ${townName}, PA. Premium Denago & Evolution electric carts with expert service. Free delivery in ${townName}. Call 1-844-844-6638`;
+  const pageDescription = `Professional golf cart sales, service & rentals in ${townName}, PA. Premium Denago & Evolution electric carts with expert service. Free delivery in ${townName}. Call 484-944-6663`;
   const keywords = `golf carts ${townName} PA, electric golf carts ${townName}, golf cart dealer ${townName}, golf cart service ${townName}, Lehigh County golf carts, ${townName} golf cart rental`;
 
   // Local business information
   const businessHours = "Mon-Fri: 8:00 AM - 6:00 PM, Sat: 9:00 AM - 4:00 PM";
-  const businessPhone = "1-844-844-6638";
+  const businessPhone = "484-944-6663";
   const businessEmail = "info@lehighgolfcarts.com";
 
   // Service area description
@@ -72,9 +72,9 @@ function LehighCountyTownPage({ townName, townType, slug }: LehighCountyTownPage
                     View Inventory
                   </Button>
                 </Link>
-                <a href="tel:1-844-844-6638">
+                <a href="tel:484-944-6663">
                   <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-blue-600">
-                    Call 1-844-844-6638
+                    Call 484-944-6663
                   </Button>
                 </a>
               </div>
@@ -226,8 +226,8 @@ function LehighCountyTownPage({ townName, townType, slug }: LehighCountyTownPage
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <Phone className="w-8 h-8 text-theme-orange mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">Call Us</h3>
-              <a href="tel:1-844-844-6638" className="text-2xl font-bold text-theme-orange hover:underline">
-                1-844-844-6638
+              <a href="tel:484-944-6663" className="text-2xl font-bold text-theme-orange hover:underline">
+                484-944-6663
               </a>
               <p className="text-sm text-gray-600 mt-2">{businessHours}</p>
             </div>

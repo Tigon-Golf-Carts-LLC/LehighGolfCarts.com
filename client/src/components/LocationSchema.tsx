@@ -24,7 +24,7 @@ export default function LocationSchema({
       "url": `https://lehighgolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
       "logo": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
       "image": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
-      "telephone": "1-844-844-6638",
+      "telephone": "484-944-6663",
       "email": "info@lehighgolfcarts.com",
       "address": {
         "@type": "PostalAddress",

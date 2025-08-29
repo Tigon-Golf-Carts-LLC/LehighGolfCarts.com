@@ -37,7 +37,7 @@ export default function LocalBusinessSchema({
     latitude: "39.3643",
     longitude: "-74.4229"
   },
-  telephone = "1-844-844-6638",
+  telephone = "484-944-6663",
   email = "info@lehighgolfcarts.com",
   url = "https://lehighgolfcarts.com",
   openingHours = [

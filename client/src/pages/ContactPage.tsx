@@ -73,6 +73,12 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
+      label: "Lehigh County Golf Carts",
+      value: "1670 Church Rd, Allentown, PA 18104",
+      phone: "484-944-6663",
+    },
+    {
+      icon: MapPin,
       label: "TIGON Golf Carts Pocono PA",
       value: "1712 Pennsylvania 940, Pocono Pines, PA 18350",
       phone: "570-643-0152",
@@ -85,13 +91,18 @@ export default function ContactPage() {
     },
     {
       icon: Phone,
-      label: "Pennsylvania Main Line",
-      value: "1-844-844-6638",
+      label: "Main Phone",
+      value: "484-944-6663",
     },
     {
       icon: Mail,
       label: "Email",
       value: "info@lehighgolfcarts.com",
+    },
+    {
+      icon: Mail,
+      label: "Email",
+      value: "lehighgolfcarts@gmail.com",
     },
     {
       icon: Globe,
@@ -111,7 +122,7 @@ export default function ContactPage() {
     <>
       <SEOHead 
         title="Contact Lehigh County Golf Carts - Sales & Service"
-        description="Contact Lehigh County Golf Carts for sales, service, and support. Pocono Pines: 570-643-0152, Scranton: 570-344-4443, PA Main: 1-844-844-6638."
+        description="Contact Lehigh County Golf Carts for sales, service, and support. Main: 484-944-6663, Pocono Pines: 570-643-0152, Scranton: 570-344-4443."
         keywords="contact Lehigh County golf carts, golf cart sales Pennsylvania, Pocono Pines showroom, Scranton golf cart service PA"
         canonicalUrl="https://lehighgolfcarts.com/contact"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"

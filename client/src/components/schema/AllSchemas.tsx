@@ -176,7 +176,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
           postalCode: "18101",
           addressCountry: "US"
         }}
-        telephone="1-844-844-6638"
+        telephone="484-944-6663"
         email="info@lehighgolfcarts.com"
         brands={["DENAGO", "EVOLUTION"]}
         services={["Golf Cart Sales", "Golf Cart Service", "Golf Cart Rentals", "Financing", "Parts & Accessories"]}
@@ -194,7 +194,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       {/* Contact Point Schema */}
       <ContactPointSchema
         contactType="customer service"
-        telephone="1-844-844-6638"
+        telephone="484-944-6663"
         email="info@lehighgolfcarts.com"
         areaServed="Lehigh County, Pennsylvania"
         availableLanguage={["English"]}
@@ -375,7 +375,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               latitude: locationLatitude,
               longitude: locationLongitude
             } : undefined}
-            telephone="1-844-844-6638"
+            telephone="484-944-6663"
             url={url}
             containedInPlace={{
               name: "Lehigh County",
@@ -398,7 +398,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               postalCode: "18000",
               addressCountry: "US"
             }}
-            telephone="1-844-844-6638"
+            telephone="484-944-6663"
             email="info@lehighgolfcarts.com"
             brands={["DENAGO", "EVOLUTION"]}
             services={["Golf Cart Sales", "Service & Repair", "Rentals", "Parts & Accessories"]}
@@ -426,7 +426,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               postalCode: "18000",
               addressCountry: "US"
             }}
-            telephone="1-844-844-6638"
+            telephone="484-944-6663"
             email="info@lehighgolfcarts.com"
             areaServed={`${locationName} ${locationType}, Lehigh County, PA`}
             vehicleTypes={["4-Seater Golf Cart", "6-Seater Golf Cart", "Utility Golf Cart"]}
@@ -539,7 +539,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               postalCode: "18101",
               addressCountry: "US"
             }}
-            telephone="1-844-844-6638"
+            telephone="484-944-6663"
             email="info@lehighgolfcarts.com"
             areaServed="Lehigh County, Pennsylvania"
             vehicleTypes={["4-Seater Golf Cart", "6-Seater Golf Cart", "Utility Golf Cart"]}

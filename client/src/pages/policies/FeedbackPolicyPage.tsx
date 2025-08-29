@@ -57,7 +57,7 @@ export default function FeedbackPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Direct Communication Channels</h3>
               <ul className="list-disc pl-6 mb-6">
                 <li><strong>Email:</strong> info@lehighgolfcarts.com</li>
-                <li><strong>Phone:</strong> 1-844-844-6638</li>
+                <li><strong>Phone:</strong> 484-944-6663</li>
                 <li><strong>In-Person:</strong> Any TIGON Golf Carts location</li>
                 <li><strong>Mail:</strong> Written feedback to our business addresses</li>
                 <li><strong>Website:</strong> Contact form and feedback sections</li>
@@ -181,7 +181,9 @@ export default function FeedbackPolicyPage() {
                 <p className="mb-2"><strong>Customer Feedback Department</strong></p>
                 <p className="mb-2">Lehigh County Golf Carts</p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Email: lehighgolfcarts@gmail.com</p>
+                <p className="mb-2">Phone: 484-944-6663</p>
+                <p className="mb-2">Address: 1670 Church Rd, Allentown, PA 18104</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p className="mb-2">Website: lehighgolfcarts.com</p>
                 <p>We appreciate your feedback and look forward to serving you better!</p>
