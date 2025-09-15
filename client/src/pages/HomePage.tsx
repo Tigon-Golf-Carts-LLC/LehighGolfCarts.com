@@ -419,19 +419,12 @@ export default function HomePage() {
             Contact us today for personalized service and expert advice
           </p>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-            <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">TIGON Golf Carts Hatfield</h3>
-              <p className="text-sm text-gray-600 mb-2">2333 Bethlehem Pike, Hatfield, PA 19440</p>
-              <p className="text-theme-orange font-semibold">(215) 595-8736</p>
-            </div>
-            
-            <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">TIGON Golf Carts Poconos</h3>
-              <p className="text-sm text-gray-600 mb-2">1712 Pennsylvania 940, Pocono Pines, PA 18350</p>
-              <p className="text-theme-orange font-semibold">(570) 643-0152</p>
+          <div className="flex justify-center mb-12">
+            <div className="bg-white p-8 rounded-lg shadow-sm text-center max-w-md">
+              <MapPin className="w-10 h-10 text-theme-orange mx-auto mb-4" />
+              <h3 className="text-xl font-bold text-gray-900 mb-3">Lehigh County Golf Carts</h3>
+              <p className="text-gray-600 mb-3">1670 Church Rd, Allentown, PA 18104</p>
+              <p className="text-theme-orange font-bold text-lg">(484) 944-6663</p>
             </div>
           </div>
 
