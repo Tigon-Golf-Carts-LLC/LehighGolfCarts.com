@@ -4,9 +4,12 @@ export default function DiversityPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Diversity Policy | Lehigh County Golf Carts"
-        description="Learn about Lehigh County Golf Carts' commitment to diversity, equity, and inclusion in our Pennsylvania workplace and customer service practices."
+        title="Diversity, Equity & Inclusion Policy"
+        description="Learn about Lehigh County Golf Carts' commitment to diversity, equity, and inclusion in our Pennsylvania workplace and customer service practices. Call 1-844-844-6638."
         keywords="diversity policy, equity inclusion, Lehigh County golf carts, workplace diversity Pennsylvania"
+        canonicalUrl="https://lehighgolfcarts.com/policies/diversity"
+        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogType="website"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -208,7 +211,7 @@ export default function DiversityPolicyPage() {
                 <p className="mb-2"><strong>Human Resources Department</strong></p>
                 <p className="mb-2">Lehigh County Golf Carts</p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com</p>
-                <p className="mb-2">Phone: 484-944-6663</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p className="mb-2">Website: lehighgolfcarts.com</p>
                 <p>Confidential reporting and support available</p>

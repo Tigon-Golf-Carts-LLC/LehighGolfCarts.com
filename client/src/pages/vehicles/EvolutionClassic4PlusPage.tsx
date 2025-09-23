@@ -9,7 +9,7 @@ export default function EvolutionClassic4PlusPage() {
       series="CLASSIC"
       price="$6,995"
       image={evolutionClassic4PlusImage}
-      seoTitle="EVOLUTION CLASSIC 4 PLUS - Traditional Golf Cart | Lehigh County Golf Carts"
+      seoTitle="EVOLUTION CLASSIC 4 PLUS"
       seoDescription="Experience the EVOLUTION CLASSIC 4 PLUS electric golf cart in Lehigh County, PA. Traditional 4-passenger golf cart with classic design and reliable performance. Call 1-844-844-6638."
       seoKeywords="EVOLUTION CLASSIC 4 PLUS, traditional golf cart, classic design, Lehigh County, Pennsylvania"
       canonicalUrl="https://lehighgolfcarts.com/vehicles/evolution-classic-4-plus"

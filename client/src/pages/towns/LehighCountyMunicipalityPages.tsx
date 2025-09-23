@@ -19,8 +19,8 @@ export function LehighCountyMunicipalityPage({ municipalitySlug }: LehighCountyM
     return <div>Municipality not found</div>;
   }
 
-  const pageTitle = `${municipality.name} ${municipality.type} Golf Carts | Lehigh County Golf Carts`;
-  const metaDescription = `Golf cart sales, rentals & service in ${municipality.name} ${municipality.type}, Lehigh County, PA. EVOLUTION & DENAGO electric golf carts. Professional installation & maintenance.`;
+  const pageTitle = `${municipality.name} Golf Cart Sales & Service`;
+  const metaDescription = `Golf cart sales, rentals & service in ${municipality.name} ${municipality.type}, Lehigh County, PA with EVOLUTION & DENAGO electric golf carts. Call 1-844-844-6638.`;
 
   // Google Maps embed URL
   const mapsUrl = `https://www.google.com/maps/embed/v1/place?key=YOUR_API_KEY&q=${municipality.name}, PA`;
@@ -44,9 +44,9 @@ export function LehighCountyMunicipalityPage({ municipalitySlug }: LehighCountyM
           serviceName: "Golf Cart Sales & Service",
           serviceDescription: `Professional golf cart sales, rentals, and service in ${municipality.name} ${municipality.type}, Lehigh County, Pennsylvania`,
           serviceOffers: [
-            { name: "Golf Cart Sales", price: "Starting at $4,995", description: "New and used golf cart sales" },
-            { name: "Golf Cart Rentals", price: "Starting at $245/day", description: "Daily, weekly, and monthly rentals" },
-            { name: "Service & Repair", price: "Varies", description: "Professional maintenance and repair services" }
+            { price: "Starting at $4,995", description: "New and used golf cart sales" },
+            { price: "Starting at $245/day", description: "Daily, weekly, and monthly rentals" },
+            { price: "Varies", description: "Professional maintenance and repair services" }
           ]
         }}
       />
@@ -202,7 +202,7 @@ export function LehighCountyMunicipalityPage({ municipalitySlug }: LehighCountyM
                 <CardContent className="space-y-3">
                   <div className="flex items-center gap-3">
                     <Phone className="h-4 w-4 text-gray-500" />
-                    <span>484-944-6663</span>
+                    <span>1-844-844-6638</span>
                   </div>
                   <div className="flex items-center gap-3">
                     <Mail className="h-4 w-4 text-gray-500" />

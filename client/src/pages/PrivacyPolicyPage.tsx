@@ -4,9 +4,12 @@ export function PrivacyPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Privacy Policy | Lehigh County Golf Carts"
-        description="Privacy Policy for Lehigh County Golf Carts. Learn how we collect, use, and protect your personal information when you visit our website or purchase golf carts. Call 1-844-844-6638."
+        title="Privacy Policy"
+        description="Learn how we collect, use, and protect your personal information when you visit our website or purchase golf carts. Call 1-844-844-6638."
         keywords="privacy policy, data protection, personal information, Lehigh County Golf Carts"
+        canonicalUrl="https://lehighgolfcarts.com/privacy-policy"
+        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogType="website"
       />
       <div className="min-h-screen bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -118,7 +121,7 @@ export function PrivacyPolicyPage() {
                 <p className="mb-2"><strong>Lehigh County Golf Carts</strong></p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com</p>
                 <p className="mb-2">Email: lehighgolfcarts@gmail.com</p>
-                <p className="mb-2">Phone: 484-944-6663</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Address: 1670 Church Rd, Allentown, PA 18104</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p>Website: lehighgolfcarts.com</p>

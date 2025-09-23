@@ -4,9 +4,12 @@ export default function PublishingPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Publishing Policy | Lehigh County Golf Carts"
-        description="Learn about Lehigh County Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our Pennsylvania website."
+        title="Publishing Policy"
+        description="Learn about Lehigh County Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies. Call 1-844-844-6638."
         keywords="publishing policy, content policy, Lehigh County golf carts, editorial guidelines"
+        canonicalUrl="https://lehighgolfcarts.com/policies/publishing"
+        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogType="website"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -162,7 +165,7 @@ export default function PublishingPolicyPage() {
                 <p className="mb-2"><strong>Content and Marketing Department</strong></p>
                 <p className="mb-2">Lehigh County Golf Carts</p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com</p>
-                <p className="mb-2">Phone: 484-944-6663</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">For content corrections or suggestions</p>
                 <p className="mb-2">Website: lehighgolfcarts.com</p>
                 <p>Response time: 24-48 hours for content inquiries</p>

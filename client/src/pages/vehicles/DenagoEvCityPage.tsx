@@ -9,7 +9,7 @@ export default function DenagoEvCityPage() {
       series="EV CITY"
       price="$15,000"
       image={denagoEvCityImage}
-      seoTitle="DENAGO EV CITY - Urban Electric Golf Cart | Lehigh County Golf Carts"
+      seoTitle="DENAGO EV CITY"
       seoDescription="Discover the DENAGO EV CITY electric golf cart in Lehigh County, PA. Street legal ready urban mobility with sleek design and efficient performance. Call 1-844-844-6638."
       seoKeywords="DENAGO EV CITY, urban electric golf cart, street legal golf cart, Lehigh County, Pennsylvania, electric vehicle"
       canonicalUrl="https://lehighgolfcarts.com/vehicles/denago-ev-city"

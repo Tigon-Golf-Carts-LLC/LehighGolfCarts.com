@@ -568,7 +568,7 @@ const LehighCountyLocationRentalPage = ({
               <div className="flex items-center gap-3">
                 <Phone className="h-6 w-6 text-orange-400" />
                 <div className="text-left">
-                  <div className="font-semibold">484-944-6663</div>
+                  <div className="font-semibold">1-844-844-6638</div>
                   <div className="text-sm text-blue-200">Call now for instant quote</div>
                 </div>
               </div>

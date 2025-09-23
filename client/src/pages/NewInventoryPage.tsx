@@ -46,8 +46,8 @@ export default function NewInventoryPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Inventory - New & Used | Lehigh County Golf Carts"
-        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle for your needs in Lehigh County, PA. Call 1-844-844-6638."
+        title="Golf Cart Inventory"
+        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION in Lehigh County, PA. Call 1-844-844-6638."
         keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Lehigh County golf carts"
         canonicalUrl="https://lehighgolfcarts.com/inventory"
         ogImage="/attached_assets/a-photograph-of-a-bright-modern-golf-car_iofSws5mRiCxoMwQwuXw4A_Yv-NWBaTQQ6ofRhClJiiIw_1753454023367.png"
@@ -246,9 +246,9 @@ export default function NewInventoryPage() {
                   Contact Our Team
                 </Button>
               </Link>
-              <a href="tel:484-944-6663">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
-                  Call 484-944-6663
+                  Call 1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -265,7 +265,7 @@ export default function NewInventoryPage() {
                   <CardTitle>Call Today</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-blue-600 mb-2">484-944-6663</p>
+                  <p className="text-2xl font-bold text-blue-600 mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Speak with our golf cart specialists</p>
                 </CardContent>
               </Card>

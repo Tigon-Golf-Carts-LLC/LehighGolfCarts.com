@@ -125,24 +125,23 @@ export default function SEOHead({
     updateTwitterTag("twitter:creator", "@lehighgolfcarts");
 
     // Structured Data (JSON-LD)
-    if (townName) {
-      const structuredData = {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": `Atlantic County Golf Carts - ${townName}`,
-        "description": description,
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": townName,
-          "addressRegion": "NJ",
-          "addressCountry": "US"
-        },
-        "telephone": "484-944-6663",
-        "email": "info@lehighgolfcarts.com",
-        "url": canonicalUrl,
-        "logo": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
-        "image": `https://lehighgolfcarts.com${ogImage}`,
-        "serviceArea": {
+    const structuredData = {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": townName ? `Lehigh County Golf Carts - ${townName}` : "Lehigh County Golf Carts",
+      "description": description,
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": townName || "Lehigh County",
+        "addressRegion": "PA",
+        "addressCountry": "US"
+      },
+      "telephone": "1-844-844-6638",
+      "email": "info@lehighgolfcarts.com",
+      "url": canonicalUrl,
+      "logo": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
+      "image": `https://lehighgolfcarts.com${ogImage}`,
+      "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {
             "@type": "GeoCoordinates",
@@ -151,7 +150,7 @@ export default function SEOHead({
           },
           "geoRadius": "50000"
         },
-        "hasOfferCatalog": {
+      "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "Golf Cart Services",
           "itemListElement": [
@@ -193,24 +192,26 @@ export default function SEOHead({
             }
           ]
         },
-        "openingHours": "Mo-Sa 09:00-18:00",
-        "aggregateRating": {
+      "openingHours": "Mo-Sa 09:00-18:00",
+      "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.8",
           "reviewCount": "127"
         },
-        "priceRange": "$$"
-      };
+      "priceRange": "$$"
+    };
 
-      const existingScript = document.querySelector('script[type="application/ld+json"]');
-      if (existingScript) {
-        existingScript.textContent = JSON.stringify(structuredData);
-      } else {
-        const script = document.createElement("script");
-        script.type = "application/ld+json";
-        script.textContent = JSON.stringify(structuredData);
-        document.head.appendChild(script);
-      }
+    // Use a unique ID for SEOHead's JSON-LD script to avoid collisions with other schema components
+    const seoHeadScriptId = 'seohead-jsonld';
+    let existingScript = document.getElementById(seoHeadScriptId);
+    if (existingScript) {
+      existingScript.textContent = JSON.stringify(structuredData);
+    } else {
+      const script = document.createElement("script");
+      script.id = seoHeadScriptId;
+      script.type = "application/ld+json";
+      script.textContent = JSON.stringify(structuredData);
+      document.head.appendChild(script);
     }
   }, [title, description, keywords, canonicalUrl, townName, ogImage, ogType]);
 

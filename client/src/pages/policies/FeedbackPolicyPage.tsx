@@ -4,9 +4,12 @@ export default function FeedbackPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Feedback Policy | Lehigh County Golf Carts"
-        description="Learn how to provide feedback to Lehigh County Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in Pennsylvania."
+        title="Customer Feedback Policy"
+        description="Learn how to provide feedback to Lehigh County Golf Carts with our commitment to customer feedback, review process, and continuous improvement. Call 1-844-844-6638."
         keywords="feedback policy, customer feedback, Lehigh County golf carts, customer service policy"
+        canonicalUrl="https://lehighgolfcarts.com/policies/feedback"
+        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogType="website"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -57,7 +60,7 @@ export default function FeedbackPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Direct Communication Channels</h3>
               <ul className="list-disc pl-6 mb-6">
                 <li><strong>Email:</strong> info@lehighgolfcarts.com</li>
-                <li><strong>Phone:</strong> 484-944-6663</li>
+                <li><strong>Phone:</strong> 1-844-844-6638</li>
                 <li><strong>In-Person:</strong> Any TIGON Golf Carts location</li>
                 <li><strong>Mail:</strong> Written feedback to our business addresses</li>
                 <li><strong>Website:</strong> Contact form and feedback sections</li>
@@ -182,7 +185,7 @@ export default function FeedbackPolicyPage() {
                 <p className="mb-2">Lehigh County Golf Carts</p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com</p>
                 <p className="mb-2">Email: lehighgolfcarts@gmail.com</p>
-                <p className="mb-2">Phone: 484-944-6663</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Address: 1670 Church Rd, Allentown, PA 18104</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p className="mb-2">Website: lehighgolfcarts.com</p>

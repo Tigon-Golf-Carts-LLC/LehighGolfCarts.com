@@ -37,7 +37,7 @@ export default function ShowroomPage() {
     {
       name: "TIGON GOLF CARTS PENNSYLVANIA",
       address: "Pennsylvania",
-      phone: "484-944-6663",
+      phone: "1-844-844-6638",
       coordinates: "41.1169824,-77.6047047",
       googleMapsUrl: "https://www.google.com/maps?cid=13935683838976847185",
       youtubeUrl: "https://www.youtube.com/@TIGONGolfCartsPennsylvania",
@@ -280,7 +280,7 @@ export default function ShowroomPage() {
                 Schedule Visit
               </Button>
             </Link>
-            <a href="tel:484-944-6663">
+            <a href="tel:1-844-844-6638">
               <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100">
                 <Phone className="w-5 h-5 mr-2" />
                 Call Today

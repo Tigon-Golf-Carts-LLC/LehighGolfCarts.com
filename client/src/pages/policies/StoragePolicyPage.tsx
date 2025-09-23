@@ -4,9 +4,12 @@ export default function StoragePolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Storage Policy | Lehigh County Golf Carts"
-        description="Learn about golf cart storage services and policies at Lehigh County Golf Carts. Seasonal storage, maintenance, and security information for Pennsylvania customers."
+        title="Golf Cart Storage Policy"
+        description="Learn about golf cart storage services and policies at Lehigh County Golf Carts with seasonal storage, maintenance, and security information. Call 1-844-844-6638."
         keywords="golf cart storage, storage policy, Lehigh County storage, Pennsylvania golf cart storage"
+        canonicalUrl="https://lehighgolfcarts.com/policies/storage"
+        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogType="website"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -183,7 +186,7 @@ export default function StoragePolicyPage() {
                 <p className="mb-2">Lehigh County Golf Carts</p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com</p>
                 <p className="mb-2">Email: lehighgolfcarts@gmail.com</p>
-                <p className="mb-2">Phone: 484-944-6663</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Address: 1670 Church Rd, Allentown, PA 18104</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p>Website: lehighgolfcarts.com</p>

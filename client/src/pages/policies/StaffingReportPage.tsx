@@ -4,9 +4,12 @@ export default function StaffingReportPage() {
   return (
     <>
       <SEOHead 
-        title="Staffing Report | Lehigh County Golf Carts"
-        description="Learn about Lehigh County Golf Carts' staffing structure, employment practices, and workforce development in Pennsylvania."
+        title="Annual Staffing Report"
+        description="Learn about Lehigh County Golf Carts' staffing structure, employment practices, and workforce development in Pennsylvania. Call 1-844-844-6638."
         keywords="staffing report, employment, Lehigh County golf carts, workforce Pennsylvania"
+        canonicalUrl="https://lehighgolfcarts.com/policies/staffing-report"
+        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogType="website"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -218,7 +221,7 @@ export default function StaffingReportPage() {
                 <p className="mb-2"><strong>Human Resources Department</strong></p>
                 <p className="mb-2">Lehigh County Golf Carts</p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com</p>
-                <p className="mb-2">Phone: 484-944-6663</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p className="mb-2">Website: lehighgolfcarts.com</p>
                 <p>Career opportunities and employment inquiries welcome</p>

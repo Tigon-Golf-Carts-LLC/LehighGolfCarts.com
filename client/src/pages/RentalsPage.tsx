@@ -184,7 +184,7 @@ export default function RentalsPage() {
                   </div>
                 </div>
 
-                <a href="tel:484-944-6663">
+                <a href="tel:1-844-844-6638">
                   <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
                     <Phone className="w-4 h-4 mr-2" />
                     RESERVE TODAY
@@ -201,8 +201,8 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals - Lehigh County Golf Carts PA"
-        description="Rent premium golf carts in Lehigh County, PA. Daily, weekly, and monthly rental options available with full insurance and delivery service."
+        title="Golf Cart Rentals in Lehigh County"
+        description="Rent premium golf carts in Lehigh County, PA with daily, weekly, and monthly rental options available with full insurance and delivery service. Call 1-844-844-6638."
         keywords="golf cart rental, Lehigh County rentals, golf cart hire, Pennsylvania golf cart rental"
         canonicalUrl="https://lehighgolfcarts.com/rentals"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
@@ -219,9 +219,9 @@ export default function RentalsPage() {
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Rent premium electric golf carts throughout Lehigh County, Pennsylvania. Perfect for events, vacations, and special occasions.
             </p>
-            <a href="tel:484-944-6663">
+            <a href="tel:1-844-844-6638">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                Call 484-944-6663
+                Call 1-844-844-6638
               </Button>
             </a>
           </div>
@@ -280,9 +280,9 @@ export default function RentalsPage() {
             <p className="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">
               Our friendly team is here to help you select the perfect golf cart rental for your needs. Whether it's for a special event, vacation, or business use, we have the right cart at the right price.
             </p>
-            <a href="tel:484-944-6663">
+            <a href="tel:1-844-844-6638">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                Call Now 484-944-6663
+                Call Now 1-844-844-6638
               </Button>
             </a>
           </div>

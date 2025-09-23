@@ -4,9 +4,12 @@ export default function DeliveryPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Delivery Policy | Lehigh County Golf Carts"
-        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in Lehigh County, Pennsylvania. Free delivery zones and scheduling information. Call 1-844-844-6638."
+        title="Delivery Policy"
+        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in Lehigh County, Pennsylvania. Call 1-844-844-6638."
         keywords="delivery policy, golf cart delivery, Lehigh County delivery, Pennsylvania golf cart shipping"
+        canonicalUrl="https://lehighgolfcarts.com/policies/delivery"
+        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogType="website"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -144,7 +147,7 @@ export default function DeliveryPolicyPage() {
                 <p className="mb-2">Lehigh County Golf Carts</p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com</p>
                 <p className="mb-2">Email: lehighgolfcarts@gmail.com</p>
-                <p className="mb-2">Phone: 484-944-6663</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Address: 1670 Church Rd, Allentown, PA 18104</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p className="mb-2">Hours: Monday-Saturday 8:00 AM - 6:00 PM</p>

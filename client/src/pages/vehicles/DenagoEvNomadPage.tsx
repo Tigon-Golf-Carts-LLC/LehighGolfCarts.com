@@ -9,7 +9,7 @@ export default function DenagoEvNomadPage() {
       series="EV NOMAD"
       price="$8,495"
       image={denagoEvNomadImage}
-      seoTitle="DENAGO EV NOMAD - Adventure Electric Golf Cart | Lehigh County Golf Carts"
+      seoTitle="DENAGO EV NOMAD"
       seoDescription="Explore with the DENAGO EV NOMAD electric golf cart in Lehigh County, PA. Adventure-ready vehicles built for exploration and off-road adventures. Call 1-844-844-6638."
       seoKeywords="DENAGO EV NOMAD, adventure golf cart, off-road electric vehicle, Lehigh County, Pennsylvania, all-terrain"
       canonicalUrl="https://lehighgolfcarts.com/vehicles/denago-ev-nomad"

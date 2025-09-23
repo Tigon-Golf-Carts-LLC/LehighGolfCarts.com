@@ -4,9 +4,12 @@ export default function TermsConditionsPage() {
   return (
     <>
       <SEOHead 
-        title="Terms & Conditions | Lehigh County Golf Carts"
-        description="Read the complete terms and conditions for Lehigh County Golf Carts. Understand your rights and responsibilities when purchasing, renting, or servicing golf carts in Pennsylvania."
+        title="Terms & Conditions"
+        description="Read the complete terms and conditions for Lehigh County Golf Carts with rights and responsibilities for purchasing, renting, or servicing golf carts. Call 1-844-844-6638."
         keywords="terms conditions, Lehigh County golf carts, Pennsylvania golf cart terms, legal agreement"
+        canonicalUrl="https://lehighgolfcarts.com/policies/terms-conditions"
+        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogType="website"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -88,7 +91,7 @@ export default function TermsConditionsPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Lehigh County Golf Carts</strong></p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com</p>
-                <p className="mb-2">Phone: 484-944-6663</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p>Website: lehighgolfcarts.com</p>
               </div>

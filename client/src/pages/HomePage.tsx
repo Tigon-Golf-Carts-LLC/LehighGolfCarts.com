@@ -24,8 +24,8 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Lehigh County Golf Carts - Premier Electric Golf Cart Dealership in Pennsylvania"
-        description="Discover premium electric golf carts from Denago and Evolution at Lehigh County Golf Carts. Expert sales, service, rentals, and financing throughout Lehigh County, PA. Call 1-844-844-6638."
+        title="Lehigh County Golf Carts Premier Dealership"
+        description="Discover premium electric golf carts from Denago and Evolution at Lehigh County's premier dealership with expert sales, service, and rentals. Call 1-844-844-6638."
         keywords="golf carts Lehigh County PA, electric golf carts Pennsylvania, Denago golf carts, Evolution golf carts, golf cart sales service rentals"
         canonicalUrl="https://lehighgolfcarts.com/"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"

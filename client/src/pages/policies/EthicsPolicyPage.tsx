@@ -4,9 +4,12 @@ export default function EthicsPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Ethics Policy | Lehigh County Golf Carts"
-        description="Learn about Lehigh County Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in Pennsylvania."
+        title="Code of Ethics & Business Conduct"
+        description="Learn about Lehigh County Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in Pennsylvania. Call 1-844-844-6638."
         keywords="ethics policy, business ethics, Lehigh County golf carts, code of conduct Pennsylvania"
+        canonicalUrl="https://lehighgolfcarts.com/policies/ethics"
+        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogType="website"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -229,7 +232,7 @@ export default function EthicsPolicyPage() {
                 <p className="mb-2">Lehigh County Golf Carts</p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com (Confidential Ethics Reports)</p>
                 <p className="mb-2">Email: lehighgolfcarts@gmail.com</p>
-                <p className="mb-2">Phone: 484-944-6663</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Address: 1670 Church Rd, Allentown, PA 18104</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p className="mb-2">Website: lehighgolfcarts.com</p>
