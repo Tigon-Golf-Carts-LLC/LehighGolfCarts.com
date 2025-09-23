@@ -9,9 +9,9 @@ export default function EvolutionCarrier6PlusPage() {
       series="CARRIER"
       price="$9,595"
       image={evolutionCarrier6PlusImage}
-      seoTitle="EVOLUTION CARRIER 6 PLUS - Utility Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Atlantic County, NJ. 6-passenger utility vehicle with enhanced cargo capacity and work features."
-      seoKeywords="EVOLUTION CARRIER 6 PLUS, utility golf cart, 6-passenger, cargo capacity, Atlantic County, New Jersey"
+      seoTitle="EVOLUTION CARRIER 6 PLUS - Utility Golf Cart | Lehigh County Golf Carts"
+      seoDescription="Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Lehigh County, PA. 6-passenger utility vehicle with enhanced cargo capacity and work features. Call 1-844-844-6638."
+      seoKeywords="EVOLUTION CARRIER 6 PLUS, utility golf cart, 6-passenger, cargo capacity, Lehigh County, Pennsylvania"
       canonicalUrl="https://lehighgolfcarts.com/vehicles/evolution-carrier-6-plus"
       seats="6"
       range="38 miles"
@@ -27,7 +27,7 @@ export default function EvolutionCarrier6PlusPage() {
         "Commercial Grade",
         "Reliable Power"
       ]}
-      description="6-passenger utility vehicle with enhanced cargo capacity and work features. The EVOLUTION CARRIER 6 PLUS is designed for both passenger transport and utility work in Atlantic County communities."
+      description="6-passenger utility vehicle with enhanced cargo capacity and work features. The EVOLUTION CARRIER 6 PLUS is designed for both passenger transport and utility work in Lehigh County communities."
       tigoUrl="https://tigongolfcarts.com/evolution/carrier/6-plus/"
     />
   );

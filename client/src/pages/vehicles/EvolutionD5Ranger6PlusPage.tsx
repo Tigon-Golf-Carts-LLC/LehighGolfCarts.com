@@ -9,9 +9,9 @@ export default function EvolutionD5Ranger6PlusPage() {
       series="D5 RANGER"
       price="$11,595"
       image={evolutionD5Ranger6PlusImage}
-      seoTitle="EVOLUTION D5 RANGER 6 PLUS - Premium 6-Seat Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Experience the EVOLUTION D5 RANGER 6 PLUS electric golf cart in Atlantic County, NJ. Extended 6-passenger seating with premium comfort and enhanced features."
-      seoKeywords="EVOLUTION D5 RANGER 6 PLUS, 6-seat golf cart, extended seating, Atlantic County, New Jersey"
+      seoTitle="EVOLUTION D5 RANGER 6 PLUS - Premium 6-Seat Golf Cart | Lehigh County Golf Carts"
+      seoDescription="Experience the EVOLUTION D5 RANGER 6 PLUS electric golf cart in Lehigh County, PA. Extended 6-passenger seating with premium comfort and enhanced features. Call 1-844-844-6638."
+      seoKeywords="EVOLUTION D5 RANGER 6 PLUS, 6-seat golf cart, extended seating, Lehigh County, Pennsylvania"
       canonicalUrl="https://lehighgolfcarts.com/vehicles/evolution-d5-ranger-6-plus"
       seats="6"
       range="40 miles"
@@ -27,7 +27,7 @@ export default function EvolutionD5Ranger6PlusPage() {
         "Reliable Operation",
         "Quality Craftsmanship"
       ]}
-      description="Extended 6-passenger seating with premium comfort and enhanced features. The EVOLUTION D5 RANGER 6 PLUS provides spacious family transportation with reliable performance for Atlantic County adventures."
+      description="Extended 6-passenger seating with premium comfort and enhanced features. The EVOLUTION D5 RANGER 6 PLUS provides spacious family transportation with reliable performance for Lehigh County adventures."
       tigoUrl="https://tigongolfcarts.com/evolution/d5-ranger/6-plus/"
     />
   );

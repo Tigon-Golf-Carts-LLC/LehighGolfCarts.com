@@ -110,7 +110,7 @@ export default function ContactPage() {
     <>
       <SEOHead 
         title="Contact Lehigh County Golf Carts - Sales & Service"
-        description="Contact Lehigh County Golf Carts for sales, service, and support. Visit our Allentown showroom or call 484-944-6663 for expert golf cart assistance."
+        description="Contact Lehigh County Golf Carts for sales, service, and support. Visit our Allentown showroom for expert golf cart assistance. Call 1-844-844-6638."
         keywords="contact Lehigh County golf carts, golf cart sales Pennsylvania, Allentown golf cart dealer, Lehigh Valley golf cart service"
         canonicalUrl="https://lehighgolfcarts.com/contact"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"

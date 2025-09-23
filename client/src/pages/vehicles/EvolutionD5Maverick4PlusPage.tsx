@@ -9,9 +9,9 @@ export default function EvolutionD5Maverick4PlusPage() {
       series="D5 MAVERICK"
       price="$9,995"
       image={evolutionD5Maverick4PlusImage}
-      seoTitle="EVOLUTION D5 MAVERICK 4 PLUS - Sport Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Discover the EVOLUTION D5 MAVERICK 4 PLUS electric golf cart in Atlantic County, NJ. Sport-oriented 4-passenger vehicle with enhanced performance and agility."
-      seoKeywords="EVOLUTION D5 MAVERICK 4 PLUS, sport golf cart, performance vehicle, Atlantic County, New Jersey"
+      seoTitle="EVOLUTION D5 MAVERICK 4 PLUS - Sport Golf Cart | Lehigh County Golf Carts"
+      seoDescription="Discover the EVOLUTION D5 MAVERICK 4 PLUS electric golf cart in Lehigh County, PA. Sport-oriented 4-passenger vehicle with enhanced performance and agility. Call 1-844-844-6638."
+      seoKeywords="EVOLUTION D5 MAVERICK 4 PLUS, sport golf cart, performance vehicle, Lehigh County, Pennsylvania"
       canonicalUrl="https://lehighgolfcarts.com/vehicles/evolution-d5-maverick-4-plus"
       seats="4"
       range="42 miles"
@@ -27,7 +27,7 @@ export default function EvolutionD5Maverick4PlusPage() {
         "Comfortable Seating",
         "Reliable Power"
       ]}
-      description="Sport-oriented 4-passenger vehicle with enhanced performance and agility. The EVOLUTION D5 MAVERICK 4 PLUS combines sporty design with practical functionality for Atlantic County enthusiasts."
+      description="Sport-oriented 4-passenger vehicle with enhanced performance and agility. The EVOLUTION D5 MAVERICK 4 PLUS combines sporty design with practical functionality for Lehigh County enthusiasts."
       tigoUrl="https://tigongolfcarts.com/evolution/d5-maverick/4-plus/"
     />
   );

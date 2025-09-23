@@ -9,9 +9,9 @@ export default function DenagoEvRoverXlPage() {
       series="EV ROVER"
       price="$9,995"
       image={denagoEvRoverXLImage}
-      seoTitle="DENAGO EV ROVER XL - Luxury Family Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Discover the DENAGO EV ROVER XL electric golf cart in Atlantic County, NJ. 6-passenger seating with luxury interior and advanced safety features."
-      seoKeywords="DENAGO EV ROVER XL, luxury golf cart, 6-passenger, Atlantic County, New Jersey, family vehicle"
+      seoTitle="DENAGO EV ROVER XL - Luxury Family Golf Cart | Lehigh County Golf Carts"
+      seoDescription="Discover the DENAGO EV ROVER XL electric golf cart in Lehigh County, PA. 6-passenger seating with luxury interior and advanced safety features. Call 1-844-844-6638."
+      seoKeywords="DENAGO EV ROVER XL, luxury golf cart, 6-passenger, Lehigh County, Pennsylvania, family vehicle"
       canonicalUrl="https://lehighgolfcarts.com/vehicles/denago-ev-rover-xl"
       seats="6"
       range="50 miles"
@@ -27,7 +27,7 @@ export default function DenagoEvRoverXlPage() {
         "Enhanced Comfort",
         "Smart Technology"
       ]}
-      description="Luxury family transportation with maximum comfort and capacity. The DENAGO EV ROVER XL features 6-passenger seating with premium interior and advanced safety systems for Atlantic County families."
+      description="Luxury family transportation with maximum comfort and capacity. The DENAGO EV ROVER XL features 6-passenger seating with premium interior and advanced safety systems for Lehigh County families."
       tigoUrl="https://tigongolfcarts.com/denago-ev/rover-xl/"
     />
   );
