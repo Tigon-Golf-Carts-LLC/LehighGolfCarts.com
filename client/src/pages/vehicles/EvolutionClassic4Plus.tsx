@@ -11,9 +11,9 @@ export default function EvolutionClassic4Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® CLASSIC 4 PLUS - Premium Golf Cart | Ocean County Golf Carts"
-        description="Experience the EVOLUTION® CLASSIC 4 PLUS with timeless design and modern electric performance. Classic styling meets contemporary technology."
-        keywords="EVOLUTION CLASSIC 4 PLUS, classic golf cart, premium electric vehicle, traditional styling, EVOLUTION dealer Ocean County"
+        title="EVOLUTION® CLASSIC 4 PLUS - Premium Golf Cart | Lehigh County Golf Carts"
+        description="Experience the EVOLUTION® CLASSIC 4 PLUS with timeless design and modern electric performance. Classic styling meets contemporary technology. Call 1-844-844-6638."
+        keywords="EVOLUTION CLASSIC 4 PLUS, classic golf cart, premium electric vehicle, traditional styling, EVOLUTION dealer Lehigh County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -250,9 +250,9 @@ export default function EvolutionClassic4Plus() {
                   Contact Us Today
                 </Button>
               </Link>
-              <a href="tel:484-944-6663">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-theme-primary">
-                  Call 484-944-6663
+                  Call 1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -269,7 +269,7 @@ export default function EvolutionClassic4Plus() {
                   <CardTitle>Call Today</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-theme-primary mb-2">484-944-6663</p>
+                  <p className="text-2xl font-bold text-theme-primary mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Speak with our EVOLUTION specialists</p>
                 </CardContent>
               </Card>

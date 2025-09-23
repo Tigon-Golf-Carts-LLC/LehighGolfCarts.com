@@ -11,10 +11,10 @@ export default function DenagoEvNomad() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV NOMAD - Adventure Electric Vehicle | Montgomery County Golf Carts"
-        description="Discover the DENAGO® EV NOMAD designed for outdoor adventures and off-road capability. Perfect for camping, hunting, and recreational activities."
-        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Montgomery County"
-        canonicalUrl="https://montcogolfcarts.com/vehicles/denago-ev-nomad"
+        title="DENAGO® EV NOMAD - Adventure Electric Vehicle | Lehigh County Golf Carts"
+        description="Discover the DENAGO® EV NOMAD designed for outdoor adventures and off-road capability. Perfect for camping, hunting, and recreational activities. Call 1-844-844-6638."
+        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Lehigh County"
+        canonicalUrl="https://lehighgolfcarts.com/vehicles/denago-ev-nomad"
         ogImage="/attached_assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg"
         ogType="product"
       />
@@ -250,7 +250,7 @@ export default function DenagoEvNomad() {
               Ready to Start Your Adventure with the DENAGO® EV NOMAD?
             </h2>
             <p className="text-xl mb-8">
-              Contact Bucks County Golf Carts today for pricing, availability, and to schedule an off-road test drive.
+              Contact Lehigh County Golf Carts today for pricing, availability, and to schedule an off-road test drive.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -258,9 +258,9 @@ export default function DenagoEvNomad() {
                   Contact Us Today
                 </Button>
               </Link>
-              <a href="tel:484-944-6663">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-theme-primary">
-                  Call 484-944-6663
+                  Call 1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -277,7 +277,7 @@ export default function DenagoEvNomad() {
                   <CardTitle>Adventure Sales</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-theme-primary mb-2">484-944-6663</p>
+                  <p className="text-2xl font-bold text-theme-primary mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Speak with our adventure vehicle specialists</p>
                 </CardContent>
               </Card>
@@ -299,11 +299,11 @@ export default function DenagoEvNomad() {
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-purple-500 mx-auto mb-4" />
-                  <CardTitle>Bucks County Service</CardTitle>
+                  <CardTitle>Lehigh County Service</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    Adventure-ready delivery and pickup service throughout Bucks County, Pennsylvania.
+                    Adventure-ready delivery and pickup service throughout Lehigh County, Pennsylvania.
                   </p>
                 </CardContent>
               </Card>

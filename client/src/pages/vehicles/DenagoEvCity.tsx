@@ -13,7 +13,7 @@ export default function DenagoEvCity() {
     <>
       <SEOHead 
         title="DENAGO® EV CITY - Urban Electric Vehicle | Lehigh County Golf Carts"
-        description="Discover the DENAGO EV CITY lineup and its unique features designed for urban mobility. Street-legal NEV perfect for city transportation and neighborhood use in Lehigh County, PA."
+        description="Discover the DENAGO EV CITY lineup and its unique features designed for urban mobility. Street-legal NEV perfect for city transportation and neighborhood use in Lehigh County, PA. Call 1-844-844-6638."
         keywords="DENAGO EV CITY, street legal electric vehicle, NEV, urban mobility, DENAGO dealer Lehigh County PA"
         canonicalUrl="https://lehighgolfcarts.com/vehicle/denago-ev-city"
         ogImage="/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg"
@@ -267,9 +267,9 @@ export default function DenagoEvCity() {
                   Contact Us Today
                 </Button>
               </Link>
-              <a href="tel:484-944-6663">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-theme-primary">
-                  Call 484-944-6663
+                  Call 1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -286,7 +286,7 @@ export default function DenagoEvCity() {
                   <CardTitle>Call Today</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-theme-primary mb-2">484-944-6663</p>
+                  <p className="text-2xl font-bold text-theme-primary mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Speak with our DENAGO specialists</p>
                 </CardContent>
               </Card>

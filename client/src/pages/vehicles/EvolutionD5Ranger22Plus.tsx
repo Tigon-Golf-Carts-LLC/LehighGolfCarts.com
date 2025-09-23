@@ -10,9 +10,9 @@ export default function EvolutionD5Ranger22Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 RANGER 2+2 PLUS - Premium Electric Golf Cart | Ocean County Golf Carts"
-        description="Discover the EVOLUTION® D5 RANGER 2+2 PLUS - Ultimate in electric vehicle performance with advanced capabilities and premium features. Available at Ocean County Golf Carts."
-        keywords="EVOLUTION D5 RANGER 2+2 PLUS, electric golf cart, premium electric vehicle, EVOLUTION dealer Ocean County"
+        title="EVOLUTION® D5 RANGER 2+2 PLUS - Premium Electric Golf Cart | Lehigh County Golf Carts"
+        description="Discover the EVOLUTION® D5 RANGER 2+2 PLUS - Ultimate in electric vehicle performance with advanced capabilities and premium features. Available at Lehigh County Golf Carts. Call 1-844-844-6638."
+        keywords="EVOLUTION D5 RANGER 2+2 PLUS, electric golf cart, premium electric vehicle, EVOLUTION dealer Lehigh County"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
@@ -249,9 +249,9 @@ export default function EvolutionD5Ranger22Plus() {
                   Contact Us Today
                 </Button>
               </Link>
-              <a href="tel:484-944-6663">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-theme-primary">
-                  Call 484-944-6663
+                  Call 1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -268,7 +268,7 @@ export default function EvolutionD5Ranger22Plus() {
                   <CardTitle>Call Today</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-theme-primary mb-2">484-944-6663</p>
+                  <p className="text-2xl font-bold text-theme-primary mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Speak with our EVOLUTION specialists</p>
                 </CardContent>
               </Card>

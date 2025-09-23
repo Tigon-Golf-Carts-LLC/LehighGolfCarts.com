@@ -5,7 +5,7 @@ export default function DeliveryPolicyPage() {
     <>
       <SEOHead 
         title="Delivery Policy | Lehigh County Golf Carts"
-        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in Lehigh County, Pennsylvania. Free delivery zones and scheduling information."
+        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in Lehigh County, Pennsylvania. Free delivery zones and scheduling information. Call 1-844-844-6638."
         keywords="delivery policy, golf cart delivery, Lehigh County delivery, Pennsylvania golf cart shipping"
       />
       
@@ -30,8 +30,8 @@ export default function DeliveryPolicyPage() {
               <p className="mb-4">Complimentary delivery within:</p>
               <ul className="list-disc pl-6 mb-6">
                 <li>All Lehigh County municipalities (25 locations)</li>
-                <li>20-mile radius from TIGON Golf Carts Pocono location</li>
-                <li>15-mile radius from TIGON Golf Carts Scranton location</li>
+                <li>20-mile radius from our main location</li>
+                <li>15-mile radius from our service centers</li>
                 <li>Minimum purchase of $5,000 for golf cart sales</li>
                 <li>All rental deliveries within city limits</li>
               </ul>
@@ -71,7 +71,7 @@ export default function DeliveryPolicyPage() {
                 <li>Available for orders placed before 2:00 PM</li>
                 <li>Subject to vehicle availability</li>
                 <li>Additional $50 rush delivery fee within free zone</li>
-                <li>Limited to Atlantic County municipalities</li>
+                <li>Limited to Lehigh County municipalities</li>
               </ul>
 
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Standard Rental Delivery</h3>

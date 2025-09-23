@@ -10,10 +10,10 @@ export default function EvolutionD6MaxGT4() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D6 MAX GT4 - Performance Golf Cart | Montgomery County Golf Carts"
-        description="Experience the EVOLUTION® D6 MAX GT4 with premium performance features and luxury appointments. High-performance electric golf cart for discerning drivers."
-        keywords="EVOLUTION D6 MAX GT4, performance golf cart, luxury electric vehicle, high performance, EVOLUTION dealer Montgomery County"
-        canonicalUrl="https://montcogolfcarts.com/vehicles/evolution-d6-max-gt4"
+        title="EVOLUTION® D6 MAX GT4 - Performance Golf Cart | Lehigh County Golf Carts"
+        description="Experience the EVOLUTION® D6 MAX GT4 with premium performance features and luxury appointments. High-performance electric golf cart for discerning drivers. Call 1-844-844-6638."
+        keywords="EVOLUTION D6 MAX GT4, performance golf cart, luxury electric vehicle, high performance, EVOLUTION dealer Lehigh County"
+        canonicalUrl="https://lehighgolfcarts.com/vehicles/evolution-d6-max-gt4"
         ogImage="/attached_assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg"
         ogType="product"
       />
@@ -244,7 +244,7 @@ export default function EvolutionD6MaxGT4() {
               Ready to Experience the EVOLUTION® D6 MAX GT4?
             </h2>
             <p className="text-xl mb-8">
-              Contact Bucks County Golf Carts today for pricing, availability, and to schedule a performance test drive.
+              Contact Lehigh County Golf Carts today for pricing, availability, and to schedule a performance test drive.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -252,9 +252,9 @@ export default function EvolutionD6MaxGT4() {
                   Contact Us Today
                 </Button>
               </Link>
-              <a href="tel:484-944-6663">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-theme-primary">
-                  Call 484-944-6663
+                  Call 1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -271,7 +271,7 @@ export default function EvolutionD6MaxGT4() {
                   <CardTitle>Performance Sales</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-theme-primary mb-2">484-944-6663</p>
+                  <p className="text-2xl font-bold text-theme-primary mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Speak with our performance specialists</p>
                 </CardContent>
               </Card>
@@ -293,11 +293,11 @@ export default function EvolutionD6MaxGT4() {
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-purple-500 mx-auto mb-4" />
-                  <CardTitle>Bucks County Service</CardTitle>
+                  <CardTitle>Lehigh County Service</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">
-                    Premium delivery and pickup service available throughout Bucks County, Pennsylvania.
+                    Premium delivery and pickup service available throughout Lehigh County, Pennsylvania.
                   </p>
                 </CardContent>
               </Card>
