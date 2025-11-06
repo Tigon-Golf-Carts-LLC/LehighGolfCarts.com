@@ -326,8 +326,8 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             description="Browse our complete inventory of electric golf carts from DENAGO and EVOLUTION"
             url={url}
             mainEntity={collectionItems.length > 0 ? collectionItems : [
-              { name: "DENAGO Electric Golf Carts", url: `${url}/denago`, description: "Premium DENAGO electric vehicles", image: "/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg" },
-              { name: "EVOLUTION Golf Carts", url: `${url}/evolution`, description: "Reliable EVOLUTION electric vehicles", image: "/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg" }
+              { name: "DENAGO Electric Golf Carts", url: `${url}/denago`, description: "Premium DENAGO electric vehicles", image: "https://lehighgolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg" },
+              { name: "EVOLUTION Golf Carts", url: `${url}/evolution`, description: "Reliable EVOLUTION electric vehicles", image: "https://lehighgolfcarts.com/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg" }
             ]}
             breadcrumb={breadcrumbs}
           />
@@ -605,7 +605,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       
       {/* Always include main company image */}
       <ImageObjectSchema
-        url="/attached_assets/Lehigh County Golf Carts (1)_1753721745051.png"
+        url="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts (1)_1753721745051.png"
         name="Lehigh County Golf Carts Logo"
         description="Lehigh County Golf Carts company logo featuring professional golf cart branding"
         width={400}
@@ -679,13 +679,13 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
           {/* <VideoObjectSchema
             name="Lehigh County Golf Carts - Electric Vehicle Showcase"
             description="Watch our showcase of premium electric golf carts from DENAGO and EVOLUTION brands"
-            thumbnailUrl="/attached_assets/image_1753728346042.png"
+            thumbnailUrl="https://lehighgolfcarts.com/attached_assets/image_1753728346042.png"
             embedUrl={`${url}#video-showcase`}
             duration="PT3M45S"
             uploadDate="2024-12-01"
             publisher={{
               name: "Lehigh County Golf Carts",
-              logo: "/attached_assets/Lehigh County Golf Carts (1)_1753721745051.png"
+              logo: "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts (1)_1753721745051.png"
             }}
           /> */}
         </>

@@ -22,7 +22,7 @@ export default function VideoObjectSchema({
   embedUrl, 
   publisher = {
     name: "Lehigh County Golf Carts",
-    logo: "/attached_assets/Lehigh County Golf Carts (1)_1753721745051.png"
+    logo: "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts (1)_1753721745051.png"
   }
 }: VideoObjectSchemaProps) {
   const videoSchema = {
