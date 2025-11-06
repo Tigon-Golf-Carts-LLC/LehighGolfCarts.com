@@ -14,7 +14,7 @@ export default function EvolutionD5Maverick6Plus() {
         description="Experience the EVOLUTION® D5 Maverick 6 Plus with luxury amenities and extended range for six-passenger family comfort. Call 1-844-844-6638."
         keywords="EVOLUTION D5 Maverick 6 Plus, luxury golf cart, 6-passenger, family ready, premium comfort, EVOLUTION dealer Lehigh County"
         canonicalUrl="https://lehighgolfcarts.com/vehicles/evolutiond5maverick6plus"
-        ogImage="/attached_assets/EVOLUTIOND5MAVERICK6PLUS_1751893115781_1753135350622.jpg"
+        ogImage="https://lehighgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK6PLUS_1751893115781_1753135350622.jpg"
         ogType="product"
       />
       

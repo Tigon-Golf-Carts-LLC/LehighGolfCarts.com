@@ -8,7 +8,7 @@ export default function DiversityPolicyPage() {
         description="Learn about Lehigh County Golf Carts' commitment to diversity, equity, and inclusion in our Pennsylvania workplace and customer service practices. Call 1-844-844-6638."
         keywords="diversity policy, equity inclusion, Lehigh County golf carts, workplace diversity Pennsylvania"
         canonicalUrl="https://lehighgolfcarts.com/policies/diversity"
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
       

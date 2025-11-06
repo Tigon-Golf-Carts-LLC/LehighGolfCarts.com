@@ -8,7 +8,7 @@ export default function StaffingReportPage() {
         description="Learn about Lehigh County Golf Carts' staffing structure, employment practices, and workforce development in Pennsylvania. Call 1-844-844-6638."
         keywords="staffing report, employment, Lehigh County golf carts, workforce Pennsylvania"
         canonicalUrl="https://lehighgolfcarts.com/policies/staffing-report"
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
       

@@ -14,7 +14,7 @@ export default function EvolutionClassic2Plus() {
         description="Discover the EVOLUTION® Classic 2 Plus with timeless design and reliable performance for traditional golf and transportation needs. Call 1-844-844-6638."
         keywords="EVOLUTION Classic 2 Plus, 2-passenger golf cart, compact golf cart, traditional design, EVOLUTION dealer Lehigh County"
         canonicalUrl="https://lehighgolfcarts.com/vehicles/evolutionclassic2plus"
-        ogImage="/attached_assets/EVOLUTIONCLASSIC2PLUS_1751893115779_1753135231314.jpg"
+        ogImage="https://lehighgolfcarts.com/attached_assets/EVOLUTIONCLASSIC2PLUS_1751893115779_1753135231314.jpg"
         ogType="product"
       />
       

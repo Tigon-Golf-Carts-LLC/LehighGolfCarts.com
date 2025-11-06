@@ -205,7 +205,7 @@ export default function RentalsPage() {
         description="Rent premium golf carts in Lehigh County, PA with daily, weekly, and monthly rental options available with full insurance and delivery service. Call 1-844-844-6638."
         keywords="golf cart rental, Lehigh County rentals, golf cart hire, Pennsylvania golf cart rental"
         canonicalUrl="https://lehighgolfcarts.com/rentals"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />
 

@@ -8,7 +8,7 @@ export default function FeedbackPolicyPage() {
         description="Learn how to provide feedback to Lehigh County Golf Carts with our commitment to customer feedback, review process, and continuous improvement. Call 1-844-844-6638."
         keywords="feedback policy, customer feedback, Lehigh County golf carts, customer service policy"
         canonicalUrl="https://lehighgolfcarts.com/policies/feedback"
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
       

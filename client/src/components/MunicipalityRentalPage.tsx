@@ -209,7 +209,7 @@ export default function MunicipalityRentalPage({
         description={pageDescription}
         keywords={keywords}
         canonicalUrl={`https://montcogolfcarts.com/${slug}`}
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />
       <LocationSchema 

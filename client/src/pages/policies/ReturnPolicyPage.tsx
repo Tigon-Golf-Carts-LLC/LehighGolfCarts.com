@@ -8,7 +8,7 @@ export default function ReturnPolicyPage() {
         description="Learn about Lehigh County Golf Carts return policy for golf cart purchases, accessories, and parts with return conditions and procedures. Call 1-844-844-6638."
         keywords="return policy, golf cart returns, Lehigh County golf carts, refund policy Pennsylvania"
         canonicalUrl="https://lehighgolfcarts.com/policies/return"
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
       

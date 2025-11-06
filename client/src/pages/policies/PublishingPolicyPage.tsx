@@ -8,7 +8,7 @@ export default function PublishingPolicyPage() {
         description="Learn about Lehigh County Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies. Call 1-844-844-6638."
         keywords="publishing policy, content policy, Lehigh County golf carts, editorial guidelines"
         canonicalUrl="https://lehighgolfcarts.com/policies/publishing"
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
       

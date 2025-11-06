@@ -8,7 +8,7 @@ export default function TermsConditionsPage() {
         description="Read the complete terms and conditions for Lehigh County Golf Carts with rights and responsibilities for purchasing, renting, or servicing golf carts. Call 1-844-844-6638."
         keywords="terms conditions, Lehigh County golf carts, Pennsylvania golf cart terms, legal agreement"
         canonicalUrl="https://lehighgolfcarts.com/policies/terms-conditions"
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
       

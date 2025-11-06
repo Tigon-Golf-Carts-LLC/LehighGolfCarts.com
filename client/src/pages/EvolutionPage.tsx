@@ -229,7 +229,7 @@ export default function EvolutionPage() {
         description="Discover EVOLUTION golf carts in Lehigh County, PA. Complete lineup of D5 RANGER, MAVERICK, CLASSIC, CARRIER, FORESTER, TURFMAN, and D6 MAX series. Expert sales & service."
         keywords="EVOLUTION golf carts Lehigh County, electric golf carts Pennsylvania, EVOLUTION D5 RANGER, EVOLUTION MAVERICK, EVOLUTION CLASSIC, golf cart sales Pennsylvania, EVOLUTION dealers"
         canonicalUrl="https://lehighgolfcarts.com/evolution"
-        ogImage="/attached_assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg"
+        ogImage="https://lehighgolfcarts.com/attached_assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg"
         ogType="product.group"
       />
 

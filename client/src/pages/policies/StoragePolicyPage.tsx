@@ -8,7 +8,7 @@ export default function StoragePolicyPage() {
         description="Learn about golf cart storage services and policies at Lehigh County Golf Carts with seasonal storage, maintenance, and security information. Call 1-844-844-6638."
         keywords="golf cart storage, storage policy, Lehigh County storage, Pennsylvania golf cart storage"
         canonicalUrl="https://lehighgolfcarts.com/policies/storage"
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
       

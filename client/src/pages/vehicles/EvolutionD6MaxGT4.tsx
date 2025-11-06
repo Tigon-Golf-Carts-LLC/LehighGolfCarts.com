@@ -14,7 +14,7 @@ export default function EvolutionD6MaxGT4() {
         description="Experience the EVOLUTION® D6 MAX GT4 with premium performance features and luxury appointments. High-performance electric golf cart for discerning drivers. Call 1-844-844-6638."
         keywords="EVOLUTION D6 MAX GT4, performance golf cart, luxury electric vehicle, high performance, EVOLUTION dealer Lehigh County"
         canonicalUrl="https://lehighgolfcarts.com/vehicles/evolution-d6-max-gt4"
-        ogImage="/attached_assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg"
+        ogImage="https://lehighgolfcarts.com/attached_assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg"
         ogType="product"
       />
       

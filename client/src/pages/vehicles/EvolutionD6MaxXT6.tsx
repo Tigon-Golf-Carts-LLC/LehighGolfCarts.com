@@ -14,7 +14,7 @@ export default function EvolutionD6MaxXT6() {
         description="Experience the EVOLUTION® D6 Max XT6 with maximum off-road capability and adventure features for six-passenger extreme terrain adventures. Call 1-844-844-6638."
         keywords="EVOLUTION D6 Max XT6, extreme terrain golf cart, 6-passenger off-road, maximum capability, adventure features, EVOLUTION dealer Lehigh County"
         canonicalUrl="https://lehighgolfcarts.com/vehicles/evolutiond6maxxt6"
-        ogImage="/attached_assets/EVOLUTIOND6MAXXT6_1751893159005_1753135437836.jpg"
+        ogImage="https://lehighgolfcarts.com/attached_assets/EVOLUTIOND6MAXXT6_1751893159005_1753135437836.jpg"
         ogType="product"
       />
       

@@ -8,7 +8,7 @@ export default function RentalPolicyPage() {
         description="Complete golf cart rental policy for Lehigh County Golf Carts with rental requirements, responsibilities, and terms. Call 1-844-844-6638."
         keywords="rental policy, golf cart rental, Lehigh County rentals, Pennsylvania golf cart rental policy"
         canonicalUrl="https://lehighgolfcarts.com/policies/rental"
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
       

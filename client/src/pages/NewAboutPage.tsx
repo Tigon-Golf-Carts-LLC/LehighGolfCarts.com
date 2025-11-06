@@ -66,7 +66,7 @@ export default function NewAboutPage() {
         description="Learn about Lehigh County's premier golf cart dealership serving all municipalities with premium DENAGO and EVOLUTION vehicles since 2010. Call 1-844-844-6638."
         keywords="Lehigh County golf carts, about us, golf cart dealer Pennsylvania, DENAGO dealer, EVOLUTION dealer"
         canonicalUrl="https://lehighgolfcarts.com/about"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
       

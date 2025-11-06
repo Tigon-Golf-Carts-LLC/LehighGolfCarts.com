@@ -242,7 +242,7 @@ const LehighCountyLocationRentalPage = ({
         keywords={`${municipality.name} golf cart rental, Lehigh County golf cart rental, ${municipality.name} PA golf cart, daily golf cart rental, weekly golf cart rental, monthly golf cart rental, ${municipality.type} golf cart rental`}
         canonicalUrl={`https://lehighgolfcarts.com/rentals/${municipality.name.toLowerCase()}`}
         townName={municipality.name}
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
 

@@ -8,7 +8,7 @@ export default function DeliveryPolicyPage() {
         description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in Lehigh County, Pennsylvania. Call 1-844-844-6638."
         keywords="delivery policy, golf cart delivery, Lehigh County delivery, Pennsylvania golf cart shipping"
         canonicalUrl="https://lehighgolfcarts.com/policies/delivery"
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
       

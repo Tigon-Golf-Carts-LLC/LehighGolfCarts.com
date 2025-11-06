@@ -8,7 +8,7 @@ export default function CorrectionsPolicyPage() {
         description="Learn about Lehigh County Golf Carts' commitment to accuracy and our process for handling corrections to published content and information. Call 1-844-844-6638."
         keywords="corrections policy, content accuracy, Lehigh County golf carts, information corrections"
         canonicalUrl="https://lehighgolfcarts.com/policies/corrections"
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
       

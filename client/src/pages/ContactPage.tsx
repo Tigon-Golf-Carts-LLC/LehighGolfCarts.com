@@ -113,7 +113,7 @@ export default function ContactPage() {
         description="Get in touch with Lehigh County Golf Carts for expert sales, service, and support throughout Pennsylvania. Call 1-844-844-6638."
         keywords="contact Lehigh County golf carts, golf cart sales Pennsylvania, Allentown golf cart dealer, Lehigh Valley golf cart service"
         canonicalUrl="https://lehighgolfcarts.com/contact"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />
 

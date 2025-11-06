@@ -8,7 +8,7 @@ export function PrivacyPolicyPage() {
         description="Learn how we collect, use, and protect your personal information when you visit our website or purchase golf carts. Call 1-844-844-6638."
         keywords="privacy policy, data protection, personal information, Lehigh County Golf Carts"
         canonicalUrl="https://lehighgolfcarts.com/privacy-policy"
-        ogImage="/attached_assets/Lehigh County Golf Carts_1753721745051.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         ogType="website"
       />
       <div className="min-h-screen bg-gray-50 py-12">

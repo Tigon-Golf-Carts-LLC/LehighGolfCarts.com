@@ -14,7 +14,7 @@ export default function EvolutionD5Maverick4Plus() {
         description="Experience the EVOLUTION® D5 Maverick 4 Plus with premium features and advanced performance for four-passenger superior comfort. Call 1-844-844-6638."
         keywords="EVOLUTION D5 Maverick 4 Plus, premium golf cart, 4-passenger, advanced features, extended range, EVOLUTION dealer Lehigh County"
         canonicalUrl="https://lehighgolfcarts.com/vehicles/evolutiond5maverick4plus"
-        ogImage="/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg"
+        ogImage="https://lehighgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg"
         ogType="product"
       />
       

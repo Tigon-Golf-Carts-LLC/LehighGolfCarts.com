@@ -45,7 +45,7 @@ export default function NewServicesPage() {
         description="Expert golf cart maintenance, repair, battery service, and custom modifications in Lehigh County, PA. Call 1-844-844-6638."
         keywords="golf cart service, golf cart repair, battery replacement, maintenance, Lehigh County"
         canonicalUrl="https://lehighgolfcarts.com/services"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
       

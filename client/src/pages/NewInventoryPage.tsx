@@ -50,7 +50,7 @@ export default function NewInventoryPage() {
         description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION in Lehigh County, PA. Call 1-844-844-6638."
         keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Lehigh County golf carts"
         canonicalUrl="https://lehighgolfcarts.com/inventory"
-        ogImage="/attached_assets/a-photograph-of-a-bright-modern-golf-car_iofSws5mRiCxoMwQwuXw4A_Yv-NWBaTQQ6ofRhClJiiIw_1753454023367.png"
+        ogImage="https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-bright-modern-golf-car_iofSws5mRiCxoMwQwuXw4A_Yv-NWBaTQQ6ofRhClJiiIw_1753454023367.png"
         ogType="website"
       />
       

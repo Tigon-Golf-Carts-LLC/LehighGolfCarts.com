@@ -14,7 +14,7 @@ export default function DenagoEvNomadXL() {
         description="Discover the DENAGO® EV Nomad XL with extended seating and enhanced storage for larger adventure groups with superior performance. Call 1-844-844-6638."
         keywords="DENAGO EV Nomad XL, adventure electric vehicle, 6-passenger golf cart, DENAGO dealer Lehigh County"
         canonicalUrl="https://lehighgolfcarts.com/vehicles/denagonomadxl"
-        ogImage="/attached_assets/DENAGONEVNOMADXL_1751893047472_1753135231313.jpg"
+        ogImage="https://lehighgolfcarts.com/attached_assets/DENAGONEVNOMADXL_1751893047472_1753135231313.jpg"
         ogType="product"
       />
       
