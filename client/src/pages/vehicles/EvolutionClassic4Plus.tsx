@@ -98,7 +98,7 @@ export default function EvolutionClassic4Plus() {
         </section>
 
         {/* Premium Features */}
-        <section className="relative py-16 px-4 bg-gray-50 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(249, 250, 251, 0.9)), url('/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png')"}}>
+        <section className="relative py-16 px-4 bg-gray-50 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(249, 250, 251, 0.9)), url('https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png')"}}>
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-4 text-theme-primary">Classic Features</h2>

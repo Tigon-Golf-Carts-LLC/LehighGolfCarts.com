@@ -113,7 +113,7 @@ export default function ServicesPage() {
         }}
       />
       {/* Hero Section */}
-      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png')"}}>
+      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
               Golf Cart Services in Lehigh County
