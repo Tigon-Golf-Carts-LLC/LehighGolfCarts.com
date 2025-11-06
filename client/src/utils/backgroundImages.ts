@@ -1,12 +1,12 @@
 
 // Hero background images for Lehigh County Golf Carts
 export const HERO_BACKGROUND_IMAGES = [
-  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZRR9v1kzQfaMthBOokf58A_20B5vOAmSkGHA5p1f5W9rQ_1753729066545.png',
-  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_QWZMkdU-T1G1R0gIQj27Ig_20B5vOAmSkGHA5p1f5W9rQ_1753729066546.png',
-  '/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png',
-  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_Y7yKhWLXRMumrUjs_hxvAA_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png',
-  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7Njsr0XSQESldJLCA09jRQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png',
-  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_4Zm8GRf0Tq-PhiXkQeyN0w_ZqW2atbRQBmR7FYMnoTMSA_1753729066547.png'
+  'https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZRR9v1kzQfaMthBOokf58A_20B5vOAmSkGHA5p1f5W9rQ_1753729066545.png',
+  'https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_QWZMkdU-T1G1R0gIQj27Ig_20B5vOAmSkGHA5p1f5W9rQ_1753729066546.png',
+  'https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png',
+  'https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_Y7yKhWLXRMumrUjs_hxvAA_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png',
+  'https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7Njsr0XSQESldJLCA09jRQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png',
+  'https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_4Zm8GRf0Tq-PhiXkQeyN0w_ZqW2atbRQBmR7FYMnoTMSA_1753729066547.png'
 ];
 
 /**
