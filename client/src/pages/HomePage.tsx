@@ -90,7 +90,7 @@ export default function HomePage() {
             </div>
             <div className="relative">
               <img 
-                src="/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
+                src="https://lehighgolfcarts.com/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
                 alt="Golf Cart" 
                 className="w-full h-auto max-w-lg mx-auto"
               />
@@ -231,7 +231,7 @@ export default function HomePage() {
             <Card className="overflow-hidden hover:shadow-lg transition-shadow">
               <div className="aspect-video bg-gray-200 relative overflow-hidden">
                 <img 
-                  src="/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135350621.jpg" 
+                  src="https://lehighgolfcarts.com/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135350621.jpg" 
                   alt="Evolution D5 Maverick 4 Plus"
                   className="w-full h-full object-cover"
                 />
@@ -263,7 +263,7 @@ export default function HomePage() {
             <Card className="overflow-hidden hover:shadow-lg transition-shadow">
               <div className="aspect-video bg-gray-200 relative overflow-hidden">
                 <img 
-                  src="/attached_assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg" 
+                  src="https://lehighgolfcarts.com/attached_assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg" 
                   alt="Evolution D6 Max XT4"
                   className="w-full h-full object-cover"
                 />
@@ -295,7 +295,7 @@ export default function HomePage() {
             <Card className="overflow-hidden hover:shadow-lg transition-shadow">
               <div className="aspect-video bg-gray-200 relative overflow-hidden">
                 <img 
-                  src="/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg" 
+                  src="https://lehighgolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg" 
                   alt="Denago EV City"
                   className="w-full h-full object-cover"
                 />

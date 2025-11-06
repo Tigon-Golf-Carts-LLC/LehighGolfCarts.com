@@ -35,7 +35,7 @@ export default function Navigation() {
           <div className="flex items-center space-x-3">
             <div className="rounded-lg">
               <img 
-                src="/attached_assets/Lehigh County Golf Carts_1753721745051.png" 
+                src="https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png" 
                 alt="Lehigh County Golf Carts Logo" 
                 className="h-16 w-16"
               />
